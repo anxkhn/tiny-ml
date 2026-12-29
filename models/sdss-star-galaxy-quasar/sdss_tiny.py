@@ -1,0 +1,1 @@
+predict=lambda x:((0 if x[3]<=13.931 else 2) if x[5]<=0.0030147 else ((0 if x[4]<=17.806 else ((0 if x[5]<=0.21359 else 1) if x[0]<=20.858 else 0)) if x[5]<=0.54071 else (1 if x[1]<=21.438 else 0)))

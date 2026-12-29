@@ -1,0 +1,3 @@
+anomaly_ecg_tiny.py: 750 bytes
+[[2508, 119], [39, 1834]]
+ECG5000 n=4500: AUROC 0.98646037, anomaly F1 0.95870361

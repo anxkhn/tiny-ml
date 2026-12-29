@@ -1,0 +1,5 @@
+sentiment_tiny.py 2986 bytes, printable ASCII
+Yelp Polarity: negative, positive
+34945/38000 accuracy = micro-F1 91.960526%
+Positive F1 91.951419%
+Gold rows, predicted columns: [[17494, 1506], [1549, 17451]]

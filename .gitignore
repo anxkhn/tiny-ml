@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+data/
+.notary/
+*.log
+*.npz
+!models/lora-adapter/base_model.npz
+*.zip
+*.tar.gz
+*.gz
+*.parquet
+*.csv
+*.wav
+*.mp4

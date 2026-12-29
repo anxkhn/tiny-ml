@@ -1,0 +1,9 @@
+484 bytes
+SAM: 1000 scenes, 868 overlapping, 2521 prompts
+[[5545763, 145], [53, 262423]]
+Dice: 99.96551%
+leakage: 0.02413%
+flood: 62.71413%
+local: 66.50201%
+RGB flood: 89.80207%
+global RGB threshold: 99.96572%

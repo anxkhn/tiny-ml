@@ -1,0 +1,7 @@
+pitch_tracker_tiny.py: 604 bytes
+Signed semitone errors: [(-19, 1), (-12, 3), (-7, 1), (-4, 1), (0, 991), (12, 3)]
+Pitch: neural / autocorrelation / FFT
+all n=1000: exact 99.10% / 68.10% / 54.70%, within 50 cents 99.10% / 68.10% / 54.70%
+missing n=399: exact 99.00% / 69.17% / 0.50%, within 50 cents 99.00% / 69.17% / 0.50%
+negative SNR n=226: exact 97.35% / 61.50% / 57.08%, within 50 cents 97.35% / 61.50% / 57.08%
+both n=86: exact 96.51% / 60.47% / 0.00%, within 50 cents 96.51% / 60.47% / 0.00%

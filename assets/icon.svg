@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="tiny-ml">
+  <rect width="64" height="64" rx="14" fill="#000"/>
+  <g fill="#ff5400" fill-opacity=".34">
+    <path d="M15 13h4v4h-4zM35 13h4v4h-4zM45 13h4v4h-4zM45 23h4v4h-4zM15 33h4v4h-4zM35 33h4v4h-4zM45 33h4v4h-4zM15 43h4v4h-4z"/>
+  </g>
+  <path fill="#ff5400" d="M23 11h8v10h10v8H31v14h10v8H23V29H13v-8h10z"/>
+</svg>

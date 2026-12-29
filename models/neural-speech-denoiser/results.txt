@@ -1,0 +1,6 @@
+audio_denoise_tiny.py: 607 bytes
+Input SNR 5 dB, test noise seed 20261229
+FSDD n=300 input: SNR gain 0.000000 dB, SI-SDR 4.987702 dB
+FSDD n=300 Wiener: SNR gain 3.699475 dB, SI-SDR 8.117119 dB
+FSDD n=300 subtraction: SNR gain 2.907295 dB, SI-SDR 7.184629 dB
+FSDD n=300 neural: SNR gain 5.832567 dB, SI-SDR 10.551575 dB

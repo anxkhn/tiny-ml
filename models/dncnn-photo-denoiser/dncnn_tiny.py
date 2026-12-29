@@ -1,0 +1,10 @@
+import numpy as n
+def f(x):
+ w=(n.frombuffer(b'OFJRHJEONIUWQUKLSGM9OJOUTLWSTJER9PG[YLJHJODARINMQ]SMFIOEAPPKSC\\URMIM[LEFPJMQVLTTJ^JJ:KOMQNJ]nUJFX>FW`V4]CWQBESTOIgYGR?MOIFOXRHWXQNENUWO?]PJSOQPCbNRJH`BbKQ?gKJRTQTJUJMNFH=gJ_MQ`MU[O8j9OHaOL][B[NMNMLRDKG\\QLPRROSPH5GL_LOQUNNemODHYMJXJS3[Y\\KeNQOUG;OCNGKG^KOQYHARQJQJJHJNPVMOQSOZIDAKOQXERQRIgYSIMRMZAOPEH\\VXULQPXH<RGNLOTSHOPVP=TNPDq~Bg~Kv 48D}DQ_GO9ZKPCUR@PPWS9SG=GReWHXO9VIOWNNB_=YKVVHC<ZBPORLHgM[M\\RBSL`D%PSdEJXUXTB"GBZIOZKKKYBAQVLIPFKPcbV]P]TV/ZRUd?9=:L`iEDIO^EK:UALGQM:EQY*_U\\@YMDXdYQMO]K\\ZS@VKQCM^LMIKmWP]UDn   4~ }~I5fuCfWcK[6F`TTUJ','B').astype('f')-79)/48
+ a,b,c,d,e=n.split(w,[325,338,507,520])
+ x=n.asarray(x,'f')
+ p=n.lib.stride_tricks.sliding_window_view(n.pad(x,2,'symmetric'),(5,5))
+ z=(p.reshape(-1,25)-x.reshape(-1,1))/25
+ for m,t in (a,b),(c,d):z=(z@m.reshape(-1,13)+t).clip(0)
+ return x+25*(z@e).reshape(x.shape)
+def predict(x):return (f(3*f(x))/3).clip(0,255)

@@ -1,0 +1,4 @@
+kalman_neural_tiny 462 bytes
+500 trajectories, seeds 1000..1499, missing fraction 0.19775
+observed frames: raw RMSE 7.069792385293408 neural 2.351294031532107 reduction % 66.74168202699599
+all frames: neural 2.5025773101769877 linear velocity 4.833657755610199 linear spring 3.577574798156561

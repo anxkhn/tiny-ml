@@ -1,0 +1,1 @@
+def predict(url):return int(not(url.count('/')==2 and url.startswith('https://www.')))

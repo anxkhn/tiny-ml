@@ -1,0 +1,150 @@
+Which world lies nearest to the Sun?
+What is the closest major body to our star among the eight worlds?
+If I flew outward from the Sun, which world would I pass first?
+Whose orbit hugs our star most closely?
+Which world has the shortest year because it sits so close to the Sun?
+Where would I find the highest surface temperature among our eight worlds?
+Which world suffers from runaway greenhouse warming?
+Name the world where greenhouse gases trap enough heat to melt lead.
+Which world sets the record for surface heat in our solar system?
+Where is greenhouse heating worse than on Earth?
+Why does the fourth planet appear red?
+Which world owes its color to rust?
+What makes the soil on the red planet look that way?
+Where would a rover encounter reddish dust?
+Which neighbor of Earth has a rusty landscape?
+Which world is the biggest in our solar system?
+Which of our gas giants has the most mass?
+Where is the Great Red Spot, on the smaller or bigger gas giant?
+Name the most massive body orbiting the Sun among the eight worlds.
+Which giant outweighs all the other planets combined?
+Which giant is best known for its bands of icy debris?
+Where can I see spectacular hoops made of ice?
+Which world is surrounded by wide icy disks?
+What has those famous flat bands around its equator?
+Which world has a halo of countless icy chunks?
+What is the main driver of sea tides?
+Which natural companion circles our home world?
+What makes ocean levels rise and fall each day?
+Which nearby body exerts the strongest tidal influence here?
+What object in the night sky is linked to high tide?
+Where does the light we see during daylight come from?
+What supplies most of the warmth reaching Earth?
+What is at the center of our solar system?
+Which object makes daylight possible here?
+What lights up the planets during the day?
+Why does a dropped stone fall?
+What force pulls an apple toward Earth?
+Why do things come back down after we throw them up?
+What prevents the planets from flying away from their orbits?
+What makes two heavy objects pull on each other?
+How quickly can photons cross empty space?
+What is the upper limit on how fast information can travel?
+How fast would a laser beam move through empty space?
+What speed do all massless particles reach in a void?
+How many meters does a photon cover each second in space?
+What kind of disturbance lets us hear music?
+How do vibrations from a drum reach me?
+What travels from a speaker to my ears through the air?
+What sort of energy is carried by noise?
+What do vibrating vocal cords create that others can hear?
+What substance exists as both steam and ice?
+What is the molecular formula of pure rain?
+What do you get when you melt an ice cube?
+What compound condenses from steam?
+What is the formula for the main ingredient of snow?
+Which gas must I breathe to stay alive?
+What part of the atmosphere sustains combustion?
+What gas do we absorb during respiration?
+Which component of air allows a candle to burn?
+How many protons does the element used in breathing have?
+What is the chemical shorthand for the yellow precious metal?
+How is the yellow metal in wedding bands abbreviated?
+Which element is prized for its yellow shine in jewelry?
+What letters denote the precious metal used in wedding jewelry?
+How do chemists abbreviate the metal in a yellow bullion bar?
+Which gemstone tops the hardness scale?
+What is the hardest mineral composed of?
+Which gem is hard enough to scratch a sapphire?
+What element forms the hardest common gemstone?
+Name the mineral ranked ten on the Mohs scale.
+What carries the instructions passed from parents to children?
+Which molecule determines inherited characteristics?
+Where is hereditary material stored in living things?
+Which substance lets offspring inherit traits?
+What holds the information that determines our inherited features?
+Which muscle keeps fluid moving in the arteries?
+What organ is responsible for circulation?
+What keeps beating inside my chest?
+What drives flow through the veins?
+Which muscle contracts rhythmically to maintain circulation?
+Which paired organs expand as I inhale?
+Where does air end up after passing down the windpipe?
+What is the role of the organs that inflate inside the chest?
+Which organs empty when we exhale?
+What takes in air with every inhalation?
+What organ in my skull coordinates movement?
+Where do I do my thinking?
+Which part of the head processes thoughts?
+What allows us to form new memories?
+What does the skull protect?
+What produces urine in the human body?
+Which organs help clear toxins from circulation?
+Which paired organs deal with dissolved waste?
+Where is urine formed before reaching the bladder?
+How does the body get rid of waste through urination?
+How do leaves turn sunlight into chemical energy?
+What process allows plants to feed themselves?
+How does a tree make its own food?
+What do plants do with captured sunshine?
+How can sunlight fuel the production of food in algae?
+Why is grass the color it is?
+What gives foliage its characteristic hue?
+What is the coloring agent found in leaves?
+Which molecule is responsible for the color of spinach?
+Why do blades of grass look that particular shade?
+Which organelle supplies energy for the cell?
+What is often called a cellular powerhouse?
+Where do our cells get most of their usable energy?
+Which cellular structures act like tiny power stations?
+In which organelle does aerobic energy production take place?
+What reads messenger RNA to assemble a chain?
+Where are amino acids linked together?
+Which structures carry out translation in cells?
+How does a cell assemble an amino acid sequence?
+What converts the instructions in RNA into chains of amino acids?
+What sends impulses along its axon?
+Which type of biological unit fires electrical signals?
+What communicates through synapses?
+What carries an impulse from one part of the body to another?
+Which signaling unit has dendrites and an axon?
+What number system uses only ones and zeros?
+How are values represented as sequences of bits?
+What radix do computers use for their bit patterns?
+What kind of numeral contains only the digits 0 and 1?
+Which notation would write five as one zero one?
+Which computer memory is erased on shutdown?
+Where does a running program keep temporary data?
+What loses its contents if I cut the power?
+Which type of memory needs continuous electricity?
+What holds my unsaved work temporarily while a program runs?
+What is the job of a computer's central processor?
+What chip does arithmetic on a computer?
+Which component runs the commands in software?
+Where are general purpose calculations performed in a PC?
+What does the main processing chip do?
+Where would I use a push operation followed by a pop?
+How does a LIFO container remove elements?
+Which data structure lets me pop only the top element?
+What collection behaves like a pile where you push onto the top?
+What is the retrieval rule for a LIFO buffer?
+What data structure mimics a waiting line?
+How does FIFO determine who gets served next?
+Which collection preserves the order of arrival when removing entries?
+What would model people waiting their turn at a counter?
+Which container hands back items according to arrival time?
+Which service finds the network address for a site name?
+How does my browser resolve a hostname?
+What converts human readable website names into numeric addresses?
+Which internet system handles name resolution?
+Where does a computer look up a website's address?

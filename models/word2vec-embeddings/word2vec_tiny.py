@@ -1,0 +1,8 @@
+import numpy as n,base64
+W="king queen prince princess duke duchess lord lady emperor empress man woman father mother son daughter brother sister uncle aunt bull cow ram ewe stallion mare rooster hen lion lioness france paris italy rome spain madrid germany berlin greece athens japan tokyo china beijing india new_delhi thailand bangkok nepal kathmandu egypt cairo kenya nairobi ghana accra mali bamako uganda kampala walk walked run ran swim swam fly flew jump jumped speak spoke say said tell told ask asked shout shouted write wrote build built draw drew paint painted make made happy sad calm angry proud ashamed brave afraid glad upset big small tall short wide narrow thick thin deep shallow hot cold wet dry sunny cloudy warm cool bright dark mouse mice chip chips disk disks byte bytes server servers atom atoms cell cells gene genes ion ions wave waves apple apples pear pears plum plums lime limes grape grapes".split()
+x=n.unpackbits(n.frombuffer(base64.b85decode("QN9Z@(f9ojN4L$nQ#(a4M88=S$KQpz7vD}AQTNI;Q@4C7*G676*Z*(4Wp<An*5^+;%TsSQ!WP*!es2zATsuW)L~m#8bZ{Sc6k|-$&U*!FMQB6`M9W201~x`%4|^PHY~x1tA8Jfn2SF#|MeAhAJoi`YL_uCs2WeJ$OmkLcT<dgV4`~kmMr?FVBx6nQ1nqBY7U+g;=4;05Y-$2;23rqp6zfj;Oz&oU4RS{59&co6OzdB3L}^@3PiqYQP0LS0MRRO#Oy6c_cWf3_frA&)P(hW3"),"B")).astype(int)*2-1
+i=n.arange(150)
+V=n.c_[x[:480].reshape(15,32)[i//10],x[480:1680].reshape(75,16)[i//2],x[1680:].reshape(10,8)[i//30*2+i%2]]
+def rank(v,*w):return [W[j] for j in (-V@v).argsort() if W[j] not in w]
+def similar(word,k=5):return rank(V[W.index(word)],word)[:k]
+def analogy(a,b,c):return rank(V[W.index(b)]-V[W.index(a)]+V[W.index(c)],a,b,c)[0]

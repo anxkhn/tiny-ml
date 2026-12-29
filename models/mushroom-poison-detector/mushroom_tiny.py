@@ -1,0 +1,1 @@
+predict=lambda x:int(x[4] not in "aln" or x[19]=="r" or x[14]=="y" or x[1]=="g" or x[0]=="c" or x[7]=="n" and x[12]=="y" or x[7]=="n" and x[20]=="c")

@@ -1,0 +1,19 @@
+import numpy as n,base64
+C=CHARS
+W=iter(n.unpackbits(n.frombuffer(base64.b85decode('BLOB'),'B')).reshape(-1,3)@[4,2,1]-4)
+def f(i,j,s):return n.fromiter(W,float,i*j).reshape(i,j)*s
+E,P,Q,R,O,A,B,U=f(65,16,.12),f(12,16,.03),f(16,48,.14),f(4,12,1),f(16,16,.06),f(16,48,.14),f(48,16,.08),f(16,65,.28)
+def l(x):return (x-x.mean(-1,keepdims=True))/(x.var(-1,keepdims=True)+1e-5)**.5
+def s(x):
+ y=n.exp(x-x.max(-1,keepdims=True));return y/y.sum(-1,keepdims=True)
+def model(i):
+ t=i.shape[1];x=E[i]+P[:t];d=n.arange(t);d=d[:,None]-d
+ q,k,v=(l(x)@Q).reshape(-1,t,3,4,4).transpose(2,0,3,1,4)
+ z=s(q@k.swapaxes(-1,-2)/2+R[:,d]-(d<0)*1e6)@v
+ x+=z.transpose(0,2,1,3).reshape(x.shape)@O
+ return l(x+n.maximum(l(x)@A,0)@B)@U
+np=n
+def generate(prompt,n,temp=1):
+ for _ in range(n):
+  i=np.array([list(map(C.index,prompt[-12:] or '\n'))]);prompt+=C[np.random.choice(65,p=s(model(i)[0,-1]/temp))]
+ return prompt

@@ -1,0 +1,4 @@
+Statlog Shuttle: Rad Flow vs rest 43500 14500
+gbdt 758 bytes
+[[3011, 11], [3, 11475]]
+GBDT: 14486/14500 = 99.903448%, macro-F1 0.99853547

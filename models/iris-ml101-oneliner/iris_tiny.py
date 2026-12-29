@@ -1,0 +1,1 @@
+predict=lambda x:(lambda a,b,c,d:(s:=[0,11.6-9*a-15.3*b+23.3*c+23*d,-23.2-12.4*a-18.7*b+31.2*c+38.7*d]).index(max(s)))(*x)

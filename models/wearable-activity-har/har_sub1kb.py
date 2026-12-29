@@ -1,0 +1,2 @@
+from numpy import *
+def predict(x):return 1+(([*b'mgfZ/#OL;B2M*0e69kR9)X3epoKShjWjVpK:n24dl:Fphpg!+!h1*:&lon7Y!"]R!hd[h[MRCQ:Sg0"> lZ$xXf/[`TLmg(39eX^_nmgo__`!<]m.7:)%^"pgd2k$.):!m*im$`3_2V4cU.G$(a2&_p))p$*n$mxmox&p)(!"(1pm.xhn)%)o&l#*)0=p1B[']//9**c_[:2]%9).reshape(6,-1)@x[cumsum(array([*b')-"$(!#!(!"!"!!%!&4#*!!!-7$$\'#\'-#!#!\'#!#-=#!=6d"!%g"#!(K"#&*#,4!'])-32)]+[-2,11,-1,-7,-10,16]).argmax()
