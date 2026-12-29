@@ -14,14 +14,14 @@
 
 <p>
   <a href="https://labs.anaskhan.me/tiny-ml/"><img src="https://img.shields.io/badge/live_playground-labs.anaskhan.me%2Ftiny--ml-ff5400?style=for-the-badge" alt="Live interactive playground"></a>
-  <a href="https://cdn.anaskhan.me/tiny-ml/tiny-ml-demo.mp4?v=2"><img src="https://img.shields.io/badge/demo_video-26s_walkthrough-111111?style=for-the-badge" alt="Watch 26s demo video"></a>
+  <a href="https://cdn.anaskhan.me/tiny-ml/tiny-ml-demo.mp4?v=3"><img src="https://img.shields.io/badge/demo_video-26s_walkthrough-111111?style=for-the-badge" alt="Watch 26s demo video"></a>
   <img src="https://img.shields.io/badge/models-64_verified-238636?style=for-the-badge" alt="64 verified models">
   <img src="https://img.shields.io/badge/size_range-44_B_to_6.6_KB-1f6feb?style=for-the-badge" alt="44 bytes to 6.6 KB each">
   <img src="https://img.shields.io/badge/under_1_KB-47_of_64-ff5400?style=for-the-badge" alt="47 under 1 KB">
   <img src="https://img.shields.io/badge/license-MIT-555555?style=for-the-badge" alt="MIT license">
 </p>
 
-[Try all 64 models live in your browser](https://labs.anaskhan.me/tiny-ml/) · [Watch the 26s demo video](https://cdn.anaskhan.me/tiny-ml/tiny-ml-demo.mp4?v=2) · [Top 100 Datasets](./surveys/top100_ml_datasets.md) · [Top 100 Papers](./surveys/top100_ml_papers.md)
+[Try all 64 models live in your browser](https://labs.anaskhan.me/tiny-ml/) · [Watch the 26s demo video](https://cdn.anaskhan.me/tiny-ml/tiny-ml-demo.mp4?v=3) · [Top 100 Datasets](./surveys/top100_ml_datasets.md) · [Top 100 Papers](./surveys/top100_ml_papers.md)
 
 </div>
 
