@@ -2,6 +2,8 @@
 
 Distinguishes Rad Flow from other shuttle states. The **758-byte** model achieved **99.903448% accuracy**.
 
+![Shuttle gradient boosting classifier: worked example](./visual.png)
+
 ## Code
 
 [`gbdt_tiny.py`](gbdt_tiny.py) contains 758 bytes including line breaks.
@@ -28,6 +30,28 @@ Rows give the true class. Columns give the prediction.
 | Rad Flow | 3 | 11475 |
 
 Correct: 14,486 of 14,500.
+
+### Detailed classification metrics
+
+Computed directly from the held-out confusion matrix above (positive class: **Rad Flow**, negative class: **Other**).
+
+| Metric | Value | Definition |
+| --- | ---: | --- |
+| Test samples (N) | 14,500 | 14,486 correct, 14 errors (0.10% error rate) |
+| True positives (TP) | 11,475 | Correctly predicted Rad Flow |
+| True negatives (TN) | 3,011 | Correctly predicted Other |
+| False positives (FP) | 11 | Other predicted as Rad Flow (FPR: 0.36%) |
+| False negatives (FN) | 3 | Rad Flow predicted as Other (FNR: 0.03%) |
+| Accuracy | 99.90% | (TP + TN) / N |
+| Balanced accuracy | 99.80% | (Sensitivity + Specificity) / 2 |
+| Precision (PPV) | 99.90% | TP / (TP + FP) |
+| Recall / Sensitivity (TPR) | 99.97% | TP / (TP + FN) |
+| Specificity (TNR) | 99.64% | TN / (TN + FP) |
+| Negative predictive value (NPV) | 99.90% | TN / (TN + FN) |
+| F1 score (Rad Flow) | 99.94% | 2 * Precision * Recall / (Precision + Recall) |
+| Macro F1 | 99.85% | Unweighted mean of class F1 scores |
+| Matthews correlation (MCC) | 0.9971 | Balanced correlation (-1 to +1) |
+| Cohen's kappa | 0.9971 | Agreement above chance |
 
 ## How it works
 

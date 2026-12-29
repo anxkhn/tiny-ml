@@ -2,6 +2,8 @@
 
 The graph model predicts a paper category from its words and citations. The 967 bytes of Python include all learned parameters. Verified result: 80.9000% accuracy.
 
+![PubMed citation classification: worked example](./visual.png)
+
 ## Code
 
 [gcn_pubmed_tiny.py](gcn_pubmed_tiny.py), 967 bytes including the model parameters and inference code.
@@ -38,6 +40,32 @@ Rows show actual classes. Columns show predictions. Correct: 809 of 1,000.
 | 0 | 150 | 14 | 16 |
 | 1 | 24 | 346 | 43 |
 | 2 | 17 | 77 | 313 |
+
+### Detailed classification metrics
+
+Computed directly from the held-out confusion matrix above.
+
+| Overall metric | Value |
+| --- | ---: |
+| Test samples (N) | 1,000 (809 correct, 191 errors) |
+| Accuracy | 80.90% |
+| Balanced accuracy (macro recall) | 81.34% |
+| Macro precision | 80.62% |
+| Macro F1 | 80.88% |
+| Weighted F1 | 80.88% |
+| Matthews correlation (MCC) | 0.6997 |
+| Cohen's kappa | 0.6986 |
+
+<details>
+<summary>Per-class breakdown (3 classes: TP, FP, FN, Precision, Recall, Specificity, F1)</summary>
+
+| Class | Support | TP | FP | FN | Precision | Recall | Specificity | F1 |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 0 | 180 | 150 | 41 | 30 | 78.53% | 83.33% | 95.00% | 80.86% |
+| 1 | 413 | 346 | 91 | 67 | 79.18% | 83.78% | 84.50% | 81.41% |
+| 2 | 407 | 313 | 59 | 94 | 84.14% | 76.90% | 90.05% | 80.36% |
+
+</details>
 
 ## How it works
 

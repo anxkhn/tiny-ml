@@ -2,6 +2,8 @@
 
 Keeps the pole upright with one weighted sum. The **52-byte** model achieved **500.0 mean return**.
 
+![CartPole balance policy: worked example](./visual.png)
+
 ## Code
 
 [`cartpole_tiny.py`](cartpole_tiny.py) contains 52 bytes including line breaks.

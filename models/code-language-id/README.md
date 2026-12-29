@@ -2,6 +2,8 @@
 
 Identifies eight languages from file excerpts. The 610-byte model scored 99.5301% accuracy.
 
+![Source language identification: worked example](./visual.png)
+
 ## Code
 
 [code_lang_tiny.py](code_lang_tiny.py), 610 bytes.
@@ -34,6 +36,37 @@ Rows show the actual label. Columns show the prediction. The diagonal accounts f
 | html | 0 | 0 | 0 | 0 | 0 | 40 | 0 | 0 |
 | bash | 0 | 0 | 0 | 0 | 0 | 0 | 51 | 0 |
 | go | 0 | 1 | 0 | 1 | 0 | 0 | 1 | 1285 |
+
+### Detailed classification metrics
+
+Computed directly from the held-out confusion matrix above.
+
+| Overall metric | Value |
+| --- | ---: |
+| Test samples (N) | 2,554 (2,542 correct, 12 errors) |
+| Accuracy | 99.53% |
+| Balanced accuracy (macro recall) | 99.15% |
+| Macro precision | 97.83% |
+| Macro F1 | 98.47% |
+| Weighted F1 | 99.53% |
+| Matthews correlation (MCC) | 0.9932 |
+| Cohen's kappa | 0.9932 |
+
+<details>
+<summary>Per-class breakdown (8 classes: TP, FP, FN, Precision, Recall, Specificity, F1)</summary>
+
+| Class | Support | TP | FP | FN | Precision | Recall | Specificity | F1 |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| python | 345 | 345 | 0 | 0 | 100.00% | 100.00% | 100.00% | 100.00% |
+| c | 355 | 352 | 1 | 3 | 99.72% | 99.15% | 99.95% | 99.44% |
+| rust | 299 | 297 | 1 | 2 | 99.66% | 99.33% | 99.96% | 99.50% |
+| javascript | 74 | 71 | 3 | 3 | 95.95% | 95.95% | 99.88% | 95.95% |
+| sql | 102 | 101 | 2 | 1 | 98.06% | 99.02% | 99.92% | 98.54% |
+| html | 40 | 40 | 3 | 0 | 93.02% | 100.00% | 99.88% | 96.39% |
+| bash | 51 | 51 | 2 | 0 | 96.23% | 100.00% | 99.92% | 98.08% |
+| go | 1,288 | 1,285 | 0 | 3 | 100.00% | 99.77% | 100.00% | 99.88% |
+
+</details>
 
 ## How it works
 

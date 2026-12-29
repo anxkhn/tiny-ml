@@ -58,6 +58,39 @@ Rows show the actual label. Columns show the prediction. The diagonal accounts f
 | VAE | 0.023558940 | 16.278442 |
 | PCA | 0.029939792 | 15.237512 |
 
+### Detailed classification metrics
+
+Computed directly from the held-out confusion matrix above.
+
+| Overall metric | Value |
+| --- | ---: |
+| Test samples (N) | 360 (343 correct, 17 errors) |
+| Accuracy | 95.28% |
+| Balanced accuracy (macro recall) | 95.24% |
+| Macro precision | 95.58% |
+| Macro F1 | 95.21% |
+| Weighted F1 | 95.22% |
+| Matthews correlation (MCC) | 0.9479 |
+| Cohen's kappa | 0.9475 |
+
+<details>
+<summary>Per-class breakdown (10 classes: TP, FP, FN, Precision, Recall, Specificity, F1)</summary>
+
+| Class | Support | TP | FP | FN | Precision | Recall | Specificity | F1 |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 0 | 36 | 35 | 0 | 1 | 100.00% | 97.22% | 100.00% | 98.59% |
+| 1 | 36 | 35 | 5 | 1 | 87.50% | 97.22% | 98.46% | 92.11% |
+| 2 | 35 | 35 | 0 | 0 | 100.00% | 100.00% | 100.00% | 100.00% |
+| 3 | 37 | 36 | 2 | 1 | 94.74% | 97.30% | 99.38% | 96.00% |
+| 4 | 36 | 36 | 1 | 0 | 97.30% | 100.00% | 99.69% | 98.63% |
+| 5 | 37 | 36 | 3 | 1 | 92.31% | 97.30% | 99.07% | 94.74% |
+| 6 | 36 | 35 | 0 | 1 | 100.00% | 97.22% | 100.00% | 98.59% |
+| 7 | 36 | 36 | 4 | 0 | 90.00% | 100.00% | 98.77% | 94.74% |
+| 8 | 35 | 28 | 0 | 7 | 100.00% | 80.00% | 100.00% | 88.89% |
+| 9 | 36 | 31 | 2 | 5 | 93.94% | 86.11% | 99.38% | 89.86% |
+
+</details>
+
 ## How it works
 
 The encoder reads the middle six columns of each image. It estimates a mean and log variance for each latent coordinate. Training samples those coordinates and penalizes departures from a standard normal prior. The decoder mixes six coordinates and their 15 pairwise products to reconstruct curved strokes. Two four-bit parameters fit in one byte.

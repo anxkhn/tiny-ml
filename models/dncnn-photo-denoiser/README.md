@@ -2,6 +2,8 @@
 
 Remove Gaussian noise with two passes of the same network. The 928-byte file scored 28.361 dB PSNR, 0.78796 SSIM.
 
+![Grayscale photo denoiser: worked example](./visual.png)
+
 ## Code
 
 `dncnn_tiny.py` (928 bytes).

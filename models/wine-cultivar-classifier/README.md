@@ -2,6 +2,8 @@
 
 206 bytes, 142 train, 36 test, 35 correct, 97.22%.
 
+![Which wine cultivar?: worked example](./visual.png)
+
 ## Code
 
 `wine_tiny.py` is 206 bytes without a trailing newline. `predict(x)` returns a zero-based index in this order: class_0, class_1, class_2.
@@ -29,6 +31,32 @@ Rows are the recorded labels. Columns are the predictions from `wine_tiny.py`.
 | class_0 | 12 | 0 | 0 |
 | class_1 | 0 | 14 | 0 |
 | class_2 | 0 | 1 | 9 |
+
+### Detailed classification metrics
+
+Computed directly from the held-out confusion matrix above.
+
+| Overall metric | Value |
+| --- | ---: |
+| Test samples (N) | 36 (35 correct, 1 errors) |
+| Accuracy | 97.22% |
+| Balanced accuracy (macro recall) | 96.67% |
+| Macro precision | 97.78% |
+| Macro F1 | 97.10% |
+| Weighted F1 | 97.20% |
+| Matthews correlation (MCC) | 0.9589 |
+| Cohen's kappa | 0.9577 |
+
+<details>
+<summary>Per-class breakdown (3 classes: TP, FP, FN, Precision, Recall, Specificity, F1)</summary>
+
+| Class | Support | TP | FP | FN | Precision | Recall | Specificity | F1 |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| class_0 | 12 | 12 | 0 | 0 | 100.00% | 100.00% | 100.00% | 100.00% |
+| class_1 | 14 | 14 | 1 | 0 | 93.33% | 100.00% | 95.45% | 96.55% |
+| class_2 | 10 | 9 | 0 | 1 | 100.00% | 90.00% | 100.00% | 94.74% |
+
+</details>
 
 ## How it works
 

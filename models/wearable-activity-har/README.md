@@ -2,6 +2,8 @@
 
 Identify six activities from smartphone sensor features. The 398-byte file scored 94.30% accuracy.
 
+![Wearable activity recognition: worked example](./visual.png)
+
 ## Code
 
 `har_sub1kb.py` (398 bytes). The file ends without a newline.
@@ -34,6 +36,35 @@ Rows show the true class. Columns show the prediction. Each entry counts test ex
    5    1    0    0   33  498    0
    6    0    0    0    0    0  537
 ```
+
+### Detailed classification metrics
+
+Computed directly from the held-out confusion matrix above.
+
+| Overall metric | Value |
+| --- | ---: |
+| Test samples (N) | 2,947 (2,779 correct, 168 errors) |
+| Accuracy | 94.30% |
+| Balanced accuracy (macro recall) | 94.25% |
+| Macro precision | 94.47% |
+| Macro F1 | 94.31% |
+| Weighted F1 | 94.29% |
+| Matthews correlation (MCC) | 0.9317 |
+| Cohen's kappa | 0.9315 |
+
+<details>
+<summary>Per-class breakdown (6 classes: TP, FP, FN, Precision, Recall, Specificity, F1)</summary>
+
+| Class | Support | TP | FP | FN | Precision | Recall | Specificity | F1 |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 1 | 496 | 480 | 37 | 16 | 92.84% | 96.77% | 98.49% | 94.77% |
+| 2 | 471 | 443 | 18 | 28 | 96.10% | 94.06% | 99.27% | 95.06% |
+| 3 | 420 | 402 | 11 | 18 | 97.34% | 95.71% | 99.56% | 96.52% |
+| 4 | 491 | 419 | 33 | 72 | 92.70% | 85.34% | 98.66% | 88.87% |
+| 5 | 532 | 498 | 69 | 34 | 87.83% | 93.61% | 97.14% | 90.63% |
+| 6 | 537 | 537 | 0 | 0 | 100.00% | 100.00% | 100.00% | 100.00% |
+
+</details>
 
 ## How it works
 

@@ -2,6 +2,8 @@
 
 Cleans noisy recordings of spoken digits. The **607-byte** model achieved **5.832567 dB SNR gain**.
 
+![Neural speech denoiser: worked example](./visual.png)
+
 ## Code
 
 [`audio_denoise_tiny.py`](audio_denoise_tiny.py) contains 607 bytes including line breaks.

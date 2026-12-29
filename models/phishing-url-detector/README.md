@@ -2,6 +2,8 @@
 
 Tests a two-condition rule on PhiUSIIL. The 86-byte model scored 99.7676% accuracy.
 
+![Phishing URL classification: worked example](./visual.png)
+
 ## Code
 
 [phishing_url_tiny.py](phishing_url_tiny.py), 86 bytes.
@@ -28,6 +30,28 @@ Rows show the actual label. Columns show the prediction. The diagonal accounts f
 | Phishing | 99 | 15528 |
 
 F1 for the positive class (phishing): 99.6822%.
+
+### Detailed classification metrics
+
+Computed directly from the held-out confusion matrix above (positive class: **Phishing**, negative class: **Legitimate**).
+
+| Metric | Value | Definition |
+| --- | ---: | --- |
+| Test samples (N) | 42,608 | 42,509 correct, 99 errors (0.23% error rate) |
+| True positives (TP) | 15,528 | Correctly predicted Phishing |
+| True negatives (TN) | 26,981 | Correctly predicted Legitimate |
+| False positives (FP) | 0 | Legitimate predicted as Phishing (FPR: 0.00%) |
+| False negatives (FN) | 99 | Phishing predicted as Legitimate (FNR: 0.63%) |
+| Accuracy | 99.77% | (TP + TN) / N |
+| Balanced accuracy | 99.68% | (Sensitivity + Specificity) / 2 |
+| Precision (PPV) | 100.00% | TP / (TP + FP) |
+| Recall / Sensitivity (TPR) | 99.37% | TP / (TP + FN) |
+| Specificity (TNR) | 100.00% | TN / (TN + FP) |
+| Negative predictive value (NPV) | 99.63% | TN / (TN + FN) |
+| F1 score (Phishing) | 99.68% | 2 * Precision * Recall / (Precision + Recall) |
+| Macro F1 | 99.75% | Unweighted mean of class F1 scores |
+| Matthews correlation (MCC) | 0.9950 | Balanced correlation (-1 to +1) |
+| Cohen's kappa | 0.9950 | Agreement above chance |
 
 ## How it works
 

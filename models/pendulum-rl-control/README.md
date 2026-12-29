@@ -2,6 +2,8 @@
 
 Swing up and balance a pendulum with a two-part torque rule. The 130-byte file scored -144.3992 mean return.
 
+![Pendulum swing-up control: worked example](./visual.png)
+
 ## Code
 
 `pendulum_tiny.py` (130 bytes).

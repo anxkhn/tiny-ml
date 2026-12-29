@@ -2,6 +2,8 @@
 
 149 bytes, 6499 train, 1625 test, 1625 correct, 100.00%.
 
+![Which mushrooms did UCI label poisonous?: worked example](./visual.png)
+
 ## Code
 
 `mushroom_tiny.py` is 149 bytes without a trailing newline. `predict(x)` returns a zero-based index in this order: edible, poisonous.
@@ -26,6 +28,28 @@ Rows are the recorded labels. Columns are the predictions from `mushroom_tiny.py
 | --- | --- | --- |
 | edible | 842 | 0 |
 | poisonous | 0 | 783 |
+
+### Detailed classification metrics
+
+Computed directly from the held-out confusion matrix above (positive class: **poisonous**, negative class: **edible**).
+
+| Metric | Value | Definition |
+| --- | ---: | --- |
+| Test samples (N) | 1,625 | 1,625 correct, 0 errors (0.00% error rate) |
+| True positives (TP) | 783 | Correctly predicted poisonous |
+| True negatives (TN) | 842 | Correctly predicted edible |
+| False positives (FP) | 0 | edible predicted as poisonous (FPR: 0.00%) |
+| False negatives (FN) | 0 | poisonous predicted as edible (FNR: 0.00%) |
+| Accuracy | 100.00% | (TP + TN) / N |
+| Balanced accuracy | 100.00% | (Sensitivity + Specificity) / 2 |
+| Precision (PPV) | 100.00% | TP / (TP + FP) |
+| Recall / Sensitivity (TPR) | 100.00% | TP / (TP + FN) |
+| Specificity (TNR) | 100.00% | TN / (TN + FP) |
+| Negative predictive value (NPV) | 100.00% | TN / (TN + FN) |
+| F1 score (poisonous) | 100.00% | 2 * Precision * Recall / (Precision + Recall) |
+| Macro F1 | 100.00% | Unweighted mean of class F1 scores |
+| Matthews correlation (MCC) | 1.0000 | Balanced correlation (-1 to +1) |
+| Cohen's kappa | 1.0000 | Agreement above chance |
 
 ## How it works
 

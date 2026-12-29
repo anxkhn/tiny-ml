@@ -2,6 +2,8 @@
 
 Forecasts position and velocity from a single starting state. The 338-byte model scored R² 0.999917701.
 
+![Learning Van der Pol dynamics: worked example](./visual.png)
+
 ## Code
 
 [neural_ode_tiny.py](neural_ode_tiny.py), 338 bytes.

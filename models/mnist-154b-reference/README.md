@@ -2,6 +2,8 @@
 
 Recognize handwritten digits with a 57-character key. Test accuracy for the two 154-byte files: Cranmer: 95.11%; Reproduction: 93.96%.
 
+![Two MNIST classifiers in 154 bytes each: worked example](./visual.png)
+
 ## Code
 
 `cranmer.py` (154 bytes). The file ends without a newline.
@@ -63,6 +65,39 @@ Reproduction: 9,396/10,000 correct (93.96%).
    8   16    4    6    5    5   21   24   17  857   19
    9    9    0    0    5   17    6    3   15   18  936
 ```
+
+### Detailed classification metrics
+
+Computed directly from the held-out confusion matrix above.
+
+| Overall metric | Value |
+| --- | ---: |
+| Test samples (N) | 10,000 (9,511 correct, 489 errors) |
+| Accuracy | 95.11% |
+| Balanced accuracy (macro recall) | 95.08% |
+| Macro precision | 95.07% |
+| Macro F1 | 95.07% |
+| Weighted F1 | 95.11% |
+| Matthews correlation (MCC) | 0.9457 |
+| Cohen's kappa | 0.9456 |
+
+<details>
+<summary>Per-class breakdown (10 classes: TP, FP, FN, Precision, Recall, Specificity, F1)</summary>
+
+| Class | Support | TP | FP | FN | Precision | Recall | Specificity | F1 |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 0 | 980 | 947 | 45 | 33 | 95.46% | 96.63% | 99.50% | 96.04% |
+| 1 | 1,135 | 1,109 | 13 | 26 | 98.84% | 97.71% | 99.85% | 98.27% |
+| 2 | 1,032 | 992 | 74 | 40 | 93.06% | 96.12% | 99.17% | 94.57% |
+| 3 | 1,010 | 958 | 64 | 52 | 93.74% | 94.85% | 99.29% | 94.29% |
+| 4 | 982 | 937 | 36 | 45 | 96.30% | 95.42% | 99.60% | 95.86% |
+| 5 | 892 | 841 | 50 | 51 | 94.39% | 94.28% | 99.45% | 94.34% |
+| 6 | 958 | 937 | 46 | 21 | 95.32% | 97.81% | 99.49% | 96.55% |
+| 7 | 1,028 | 958 | 41 | 70 | 95.90% | 93.19% | 99.54% | 94.52% |
+| 8 | 974 | 893 | 58 | 81 | 93.90% | 91.68% | 99.36% | 92.78% |
+| 9 | 1,009 | 939 | 62 | 70 | 93.81% | 93.06% | 99.31% | 93.43% |
+
+</details>
 
 ## How it works
 

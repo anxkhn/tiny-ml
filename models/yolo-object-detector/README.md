@@ -63,6 +63,39 @@ Rows show actual classes. Columns show predictions. Correct: 1,860 of 2,000.
 | 8 | 1 | 0 | 2 | 1 | 1 | 2 | 3 | 0 | 183 | 6 |
 | 9 | 2 | 2 | 1 | 5 | 4 | 3 | 1 | 4 | 1 | 180 |
 
+### Detailed classification metrics
+
+Computed directly from the held-out confusion matrix above.
+
+| Overall metric | Value |
+| --- | ---: |
+| Test samples (N) | 2,000 (1,860 correct, 140 errors) |
+| Accuracy | 93.00% |
+| Balanced accuracy (macro recall) | 93.02% |
+| Macro precision | 93.04% |
+| Macro F1 | 93.02% |
+| Weighted F1 | 93.00% |
+| Matthews correlation (MCC) | 0.9222 |
+| Cohen's kappa | 0.9222 |
+
+<details>
+<summary>Per-class breakdown (10 classes: TP, FP, FN, Precision, Recall, Specificity, F1)</summary>
+
+| Class | Support | TP | FP | FN | Precision | Recall | Specificity | F1 |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 0 | 195 | 189 | 10 | 6 | 94.97% | 96.92% | 99.45% | 95.94% |
+| 1 | 202 | 197 | 6 | 5 | 97.04% | 97.52% | 99.67% | 97.28% |
+| 2 | 204 | 186 | 26 | 18 | 87.74% | 91.18% | 98.55% | 89.42% |
+| 3 | 198 | 186 | 17 | 12 | 91.63% | 93.94% | 99.06% | 92.77% |
+| 4 | 193 | 180 | 11 | 13 | 94.24% | 93.26% | 99.39% | 93.75% |
+| 5 | 194 | 179 | 11 | 15 | 94.21% | 92.27% | 99.39% | 93.23% |
+| 6 | 197 | 182 | 16 | 15 | 91.92% | 92.39% | 99.11% | 92.15% |
+| 7 | 215 | 198 | 13 | 17 | 93.84% | 92.09% | 99.27% | 92.96% |
+| 8 | 199 | 183 | 10 | 16 | 94.82% | 91.96% | 99.44% | 93.37% |
+| 9 | 203 | 180 | 20 | 23 | 90.00% | 88.67% | 98.89% | 89.33% |
+
+</details>
+
 ## How it works
 
 Four convolution layers share four-bit weights across a 3 by 3 grid. Each cell predicts objectness, box geometry and digit scores. The detector suppresses overlapping proposals. The grid limits where digits can appear, and the test excludes occlusion.

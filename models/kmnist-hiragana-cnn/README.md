@@ -2,6 +2,8 @@
 
 Read cursive hiragana with two-bit convolution kernels. The 1,884-byte file scored 90.89% accuracy.
 
+![Kuzushiji-MNIST hiragana classifier: worked example](./visual.png)
+
 ## Code
 
 `kmnist_tiny.py` (1,884 bytes). The file ends without a newline.
@@ -37,6 +39,39 @@ Rows show the true class. Columns show the prediction. Each entry counts test ex
    8    3   39    4    1   16    4    6    1  915   11
    9    6    7    1    0   22    3    5    5    4  947
 ```
+
+### Detailed classification metrics
+
+Computed directly from the held-out confusion matrix above.
+
+| Overall metric | Value |
+| --- | ---: |
+| Test samples (N) | 10,000 (9,089 correct, 911 errors) |
+| Accuracy | 90.89% |
+| Balanced accuracy (macro recall) | 90.89% |
+| Macro precision | 91.20% |
+| Macro F1 | 90.92% |
+| Weighted F1 | 90.92% |
+| Matthews correlation (MCC) | 0.8991 |
+| Cohen's kappa | 0.8988 |
+
+<details>
+<summary>Per-class breakdown (10 classes: TP, FP, FN, Precision, Recall, Specificity, F1)</summary>
+
+| Class | Support | TP | FP | FN | Precision | Recall | Specificity | F1 |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 0 | 1,000 | 941 | 33 | 59 | 96.61% | 94.10% | 99.63% | 95.34% |
+| 1 | 1,000 | 876 | 92 | 124 | 90.50% | 87.60% | 98.98% | 89.02% |
+| 2 | 1,000 | 856 | 98 | 144 | 89.73% | 85.60% | 98.91% | 87.62% |
+| 3 | 1,000 | 942 | 78 | 58 | 92.35% | 94.20% | 99.13% | 93.27% |
+| 4 | 1,000 | 909 | 195 | 91 | 82.34% | 90.90% | 97.83% | 86.41% |
+| 5 | 1,000 | 857 | 25 | 143 | 97.17% | 85.70% | 99.72% | 91.07% |
+| 6 | 1,000 | 970 | 190 | 30 | 83.62% | 97.00% | 97.89% | 89.81% |
+| 7 | 1,000 | 876 | 48 | 124 | 94.81% | 87.60% | 99.47% | 91.06% |
+| 8 | 1,000 | 915 | 93 | 85 | 90.77% | 91.50% | 98.97% | 91.14% |
+| 9 | 1,000 | 947 | 59 | 53 | 94.14% | 94.70% | 99.34% | 94.42% |
+
+</details>
 
 ## How it works
 

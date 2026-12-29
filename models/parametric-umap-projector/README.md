@@ -44,6 +44,39 @@ Rows give the true class. Columns give the prediction.
 
 Correct: 350 of 360. Test trustworthiness at five neighbors was 0.9330934343434344. A two-component PCA projection with the same neighbor rule got 220 of 360 correct.
 
+### Detailed classification metrics
+
+Computed directly from the held-out confusion matrix above.
+
+| Overall metric | Value |
+| --- | ---: |
+| Test samples (N) | 360 (350 correct, 10 errors) |
+| Accuracy | 97.22% |
+| Balanced accuracy (macro recall) | 97.19% |
+| Macro precision | 97.37% |
+| Macro F1 | 97.23% |
+| Weighted F1 | 97.25% |
+| Matthews correlation (MCC) | 0.9693 |
+| Cohen's kappa | 0.9691 |
+
+<details>
+<summary>Per-class breakdown (10 classes: TP, FP, FN, Precision, Recall, Specificity, F1)</summary>
+
+| Class | Support | TP | FP | FN | Precision | Recall | Specificity | F1 |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 0 | 36 | 34 | 0 | 2 | 100.00% | 94.44% | 100.00% | 97.14% |
+| 1 | 36 | 35 | 5 | 1 | 87.50% | 97.22% | 98.46% | 92.11% |
+| 2 | 35 | 34 | 0 | 1 | 100.00% | 97.14% | 100.00% | 98.55% |
+| 3 | 37 | 37 | 0 | 0 | 100.00% | 100.00% | 100.00% | 100.00% |
+| 4 | 36 | 35 | 2 | 1 | 94.59% | 97.22% | 99.38% | 95.89% |
+| 5 | 37 | 37 | 1 | 0 | 97.37% | 100.00% | 99.69% | 98.67% |
+| 6 | 36 | 35 | 1 | 1 | 97.22% | 97.22% | 99.69% | 97.22% |
+| 7 | 36 | 36 | 0 | 0 | 100.00% | 100.00% | 100.00% | 100.00% |
+| 8 | 35 | 32 | 1 | 3 | 96.97% | 91.43% | 99.69% | 94.12% |
+| 9 | 36 | 35 | 0 | 1 | 100.00% | 97.22% | 100.00% | 98.59% |
+
+</details>
+
 ## How it works
 
 A supervised training graph connects nearby examples of the same digit. A 64-to-20 layer learns to place similar examples together. The output averages 20 learned points with softmax weights. Four possible input weights let the export pack three per character. The byte count excludes the separate 5-NN classifier and its training points.

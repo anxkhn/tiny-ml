@@ -2,6 +2,8 @@
 
 Double both image dimensions with one shared subpixel predictor. The 862-byte file scored 31.390 dB PSNR, 0.90618 SSIM.
 
+![Twofold image enlargement: worked example](./visual.png)
+
 ## Code
 
 `srcnn_tiny.py` (862 bytes).

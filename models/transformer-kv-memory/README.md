@@ -2,6 +2,8 @@
 
 One attention head recalls the value paired with a query key. The 804 bytes of Python include all learned parameters. Verified result: 100.0000% accuracy.
 
+![Key-value memory with attention: worked example](./visual.png)
+
 ## Code
 
 [transformer_kv_tiny.py](transformer_kv_tiny.py), 804 bytes including the model parameters and inference code.
@@ -41,6 +43,37 @@ Rows show actual classes. Columns show predictions. Correct: 8,000 of 8,000.
 | 5 | 0 | 0 | 0 | 0 | 0 | 1028 | 0 | 0 |
 | 6 | 0 | 0 | 0 | 0 | 0 | 0 | 980 | 0 |
 | 7 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 982 |
+
+### Detailed classification metrics
+
+Computed directly from the held-out confusion matrix above.
+
+| Overall metric | Value |
+| --- | ---: |
+| Test samples (N) | 8,000 (8,000 correct, 0 errors) |
+| Accuracy | 100.00% |
+| Balanced accuracy (macro recall) | 100.00% |
+| Macro precision | 100.00% |
+| Macro F1 | 100.00% |
+| Weighted F1 | 100.00% |
+| Matthews correlation (MCC) | 1.0000 |
+| Cohen's kappa | 1.0000 |
+
+<details>
+<summary>Per-class breakdown (8 classes: TP, FP, FN, Precision, Recall, Specificity, F1)</summary>
+
+| Class | Support | TP | FP | FN | Precision | Recall | Specificity | F1 |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 0 | 1,004 | 1,004 | 0 | 0 | 100.00% | 100.00% | 100.00% | 100.00% |
+| 1 | 1,003 | 1,003 | 0 | 0 | 100.00% | 100.00% | 100.00% | 100.00% |
+| 2 | 997 | 997 | 0 | 0 | 100.00% | 100.00% | 100.00% | 100.00% |
+| 3 | 1,019 | 1,019 | 0 | 0 | 100.00% | 100.00% | 100.00% | 100.00% |
+| 4 | 987 | 987 | 0 | 0 | 100.00% | 100.00% | 100.00% | 100.00% |
+| 5 | 1,028 | 1,028 | 0 | 0 | 100.00% | 100.00% | 100.00% | 100.00% |
+| 6 | 980 | 980 | 0 | 0 | 100.00% | 100.00% | 100.00% | 100.00% |
+| 7 | 982 | 982 | 0 | 0 | 100.00% | 100.00% | 100.00% | 100.00% |
+
+</details>
 
 ## How it works
 

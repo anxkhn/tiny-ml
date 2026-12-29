@@ -2,6 +2,8 @@
 
 The encoder matches handwritten digits to descriptions of their shapes. The 2868 bytes of Python include all learned parameters. Verified result: 92.29% image-to-text accuracy.
 
+![Digit retrieval with two encoders: worked example](./visual.png)
+
 ## Code
 
 [clip_tiny.py](clip_tiny.py), 2868 bytes including the model parameters and inference code.
@@ -53,6 +55,39 @@ Rows show actual classes. Columns show predictions. Correct: 9,229 of 10,000.
 | 7 | 0 | 2 | 17 | 4 | 0 | 1 | 0 | 1001 | 3 | 0 |
 | 8 | 2 | 0 | 3 | 15 | 5 | 22 | 4 | 16 | 907 | 0 |
 | 9 | 11 | 1 | 0 | 27 | 58 | 42 | 1 | 234 | 6 | 629 |
+
+### Detailed classification metrics
+
+Computed directly from the held-out confusion matrix above.
+
+| Overall metric | Value |
+| --- | ---: |
+| Test samples (N) | 10,000 (9,229 correct, 771 errors) |
+| Accuracy | 92.29% |
+| Balanced accuracy (macro recall) | 92.29% |
+| Macro precision | 92.96% |
+| Macro F1 | 92.06% |
+| Weighted F1 | 92.08% |
+| Matthews correlation (MCC) | 0.9154 |
+| Cohen's kappa | 0.9143 |
+
+<details>
+<summary>Per-class breakdown (10 classes: TP, FP, FN, Precision, Recall, Specificity, F1)</summary>
+
+| Class | Support | TP | FP | FN | Precision | Recall | Specificity | F1 |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 0 | 980 | 945 | 24 | 35 | 97.52% | 96.43% | 99.73% | 96.97% |
+| 1 | 1,135 | 1,090 | 16 | 45 | 98.55% | 96.04% | 99.82% | 97.28% |
+| 2 | 1,032 | 975 | 44 | 57 | 95.68% | 94.48% | 99.51% | 95.08% |
+| 3 | 1,010 | 973 | 95 | 37 | 91.10% | 96.34% | 98.94% | 93.65% |
+| 4 | 982 | 947 | 71 | 35 | 93.03% | 96.44% | 99.21% | 94.70% |
+| 5 | 892 | 829 | 80 | 63 | 91.20% | 92.94% | 99.12% | 92.06% |
+| 6 | 958 | 933 | 56 | 25 | 94.34% | 97.39% | 99.38% | 95.84% |
+| 7 | 1,028 | 1,001 | 302 | 27 | 76.82% | 97.37% | 96.63% | 85.89% |
+| 8 | 974 | 907 | 79 | 67 | 91.99% | 93.12% | 99.12% | 92.55% |
+| 9 | 1,009 | 629 | 4 | 380 | 99.37% | 62.34% | 99.96% | 76.61% |
+
+</details>
 
 ## How it works
 

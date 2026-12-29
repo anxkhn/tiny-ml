@@ -2,6 +2,8 @@
 
 Distinguishes pulsar candidates from radio noise. The 225-byte model scored 98.184358% accuracy.
 
+![Pulsar candidates in HTRU2: worked example](./visual.png)
+
 ## Code
 
 [pulsar_tiny.py](pulsar_tiny.py), 225 bytes.
@@ -32,6 +34,28 @@ Rows show the actual label. Columns show the prediction. The diagonal accounts f
 | Pulsar | 47 | 281 |
 
 Balanced accuracy: 92.558613%. F1 for the positive class (pulsar): 89.633174%.
+
+### Detailed classification metrics
+
+Computed directly from the held-out confusion matrix above (positive class: **Pulsar**, negative class: **Noise**).
+
+| Metric | Value | Definition |
+| --- | ---: | --- |
+| Test samples (N) | 3,580 | 3,515 correct, 65 errors (1.82% error rate) |
+| True positives (TP) | 281 | Correctly predicted Pulsar |
+| True negatives (TN) | 3,234 | Correctly predicted Noise |
+| False positives (FP) | 18 | Noise predicted as Pulsar (FPR: 0.55%) |
+| False negatives (FN) | 47 | Pulsar predicted as Noise (FNR: 14.33%) |
+| Accuracy | 98.18% | (TP + TN) / N |
+| Balanced accuracy | 92.56% | (Sensitivity + Specificity) / 2 |
+| Precision (PPV) | 93.98% | TP / (TP + FP) |
+| Recall / Sensitivity (TPR) | 85.67% | TP / (TP + FN) |
+| Specificity (TNR) | 99.45% | TN / (TN + FP) |
+| Negative predictive value (NPV) | 98.57% | TN / (TN + FN) |
+| F1 score (Pulsar) | 89.63% | 2 * Precision * Recall / (Precision + Recall) |
+| Macro F1 | 94.32% | Unweighted mean of class F1 scores |
+| Matthews correlation (MCC) | 0.8875 | Balanced correlation (-1 to +1) |
+| Cohen's kappa | 0.8864 | Agreement above chance |
 
 ## How it works
 

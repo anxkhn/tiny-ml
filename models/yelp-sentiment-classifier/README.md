@@ -2,6 +2,8 @@
 
 Labels a review as positive or negative. The **2986-byte** model achieved **91.960526% accuracy**.
 
+![Yelp sentiment classifier: worked example](./visual.png)
+
 ## Code
 
 [`sentiment_tiny.py`](sentiment_tiny.py) contains 2986 bytes including line breaks.
@@ -39,6 +41,28 @@ Rows give the true class. Columns give the prediction.
 | Positive | 1549 | 17451 |
 
 Correct: 34,945 of 38,000. Positive F1 91.951419%.
+
+### Detailed classification metrics
+
+Computed directly from the held-out confusion matrix above (positive class: **Positive**, negative class: **Negative**).
+
+| Metric | Value | Definition |
+| --- | ---: | --- |
+| Test samples (N) | 38,000 | 34,945 correct, 3,055 errors (8.04% error rate) |
+| True positives (TP) | 17,451 | Correctly predicted Positive |
+| True negatives (TN) | 17,494 | Correctly predicted Negative |
+| False positives (FP) | 1,506 | Negative predicted as Positive (FPR: 7.93%) |
+| False negatives (FN) | 1,549 | Positive predicted as Negative (FNR: 8.15%) |
+| Accuracy | 91.96% | (TP + TN) / N |
+| Balanced accuracy | 91.96% | (Sensitivity + Specificity) / 2 |
+| Precision (PPV) | 92.06% | TP / (TP + FP) |
+| Recall / Sensitivity (TPR) | 91.85% | TP / (TP + FN) |
+| Specificity (TNR) | 92.07% | TN / (TN + FP) |
+| Negative predictive value (NPV) | 91.87% | TN / (TN + FN) |
+| F1 score (Positive) | 91.95% | 2 * Precision * Recall / (Precision + Recall) |
+| Macro F1 | 91.96% | Unweighted mean of class F1 scores |
+| Matthews correlation (MCC) | 0.8392 | Balanced correlation (-1 to +1) |
+| Cohen's kappa | 0.8392 | Agreement above chance |
 
 ## How it works
 

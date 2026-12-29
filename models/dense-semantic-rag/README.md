@@ -2,6 +2,8 @@
 
 The retriever selects an answer from a fixed set of facts. The 2494 bytes of Python include all learned parameters. Verified result: 92.00% recall@1.
 
+![Dense retrieval over short facts: worked example](./visual.png)
+
 ## Code
 
 [rag_tiny.py](rag_tiny.py), 2494 bytes including the model parameters and inference code.

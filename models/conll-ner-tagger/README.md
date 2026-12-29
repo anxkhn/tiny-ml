@@ -2,6 +2,8 @@
 
 Tags people, organizations, places and other named entities. The **1494-byte** model achieved **92.563799% token accuracy**.
 
+![CoNLL English entity tagger: worked example](./visual.png)
+
 ## Code
 
 [`ner_tagger_tiny.py`](ner_tagger_tiny.py) contains 1494 bytes including line breaks.
@@ -42,6 +44,34 @@ Rows give the true class. Columns give the prediction.
 | MISC | 130 | 121 | 35 | 31 | 601 |
 
 Correct: 42,982 of 46,435. Entity-only token F1 66.027994%.
+
+### Detailed classification metrics
+
+Computed directly from the held-out confusion matrix above.
+
+| Overall metric | Value |
+| --- | ---: |
+| Test samples (N) | 46,435 (42,982 correct, 3,453 errors) |
+| Accuracy | 92.56% |
+| Balanced accuracy (macro recall) | 71.81% |
+| Macro precision | 72.57% |
+| Macro F1 | 71.50% |
+| Weighted F1 | 92.42% |
+| Matthews correlation (MCC) | 0.7591 |
+| Cohen's kappa | 0.7584 |
+
+<details>
+<summary>Per-class breakdown (5 classes: TP, FP, FN, Precision, Recall, Specificity, F1)</summary>
+
+| Class | Support | TP | FP | FN | Precision | Recall | Specificity | F1 |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| O | 38,323 | 37,675 | 797 | 648 | 97.93% | 98.31% | 90.18% | 98.12% |
+| PER | 2,773 | 2,209 | 1,232 | 564 | 64.20% | 79.66% | 97.18% | 71.10% |
+| ORG | 2,496 | 1,187 | 530 | 1,309 | 69.13% | 47.56% | 98.79% | 56.35% |
+| LOC | 1,925 | 1,310 | 414 | 615 | 75.99% | 68.05% | 99.07% | 71.80% |
+| MISC | 918 | 601 | 480 | 317 | 55.60% | 65.47% | 98.95% | 60.13% |
+
+</details>
 
 ## How it works
 

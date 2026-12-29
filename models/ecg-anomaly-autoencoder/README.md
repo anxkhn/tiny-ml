@@ -2,6 +2,8 @@
 
 Flags beats that reconstruct poorly. The **750-byte** model achieved **0.98646037 AUROC**.
 
+![ECG anomaly autoencoder: worked example](./visual.png)
+
 ## Code
 
 [`anomaly_ecg_tiny.py`](anomaly_ecg_tiny.py) contains 750 bytes including line breaks.
@@ -33,6 +35,28 @@ Rows give the true class. Columns give the prediction.
 | Anomaly | 39 | 1834 |
 
 Correct: 4,342 of 4,500. Anomaly F1: 0.95870361. AUROC uses the continuous error before thresholding.
+
+### Detailed classification metrics
+
+Computed directly from the held-out confusion matrix above (positive class: **Anomaly**, negative class: **Normal**).
+
+| Metric | Value | Definition |
+| --- | ---: | --- |
+| Test samples (N) | 4,500 | 4,342 correct, 158 errors (3.51% error rate) |
+| True positives (TP) | 1,834 | Correctly predicted Anomaly |
+| True negatives (TN) | 2,508 | Correctly predicted Normal |
+| False positives (FP) | 119 | Normal predicted as Anomaly (FPR: 4.53%) |
+| False negatives (FN) | 39 | Anomaly predicted as Normal (FNR: 2.08%) |
+| Accuracy | 96.49% | (TP + TN) / N |
+| Balanced accuracy | 96.69% | (Sensitivity + Specificity) / 2 |
+| Precision (PPV) | 93.91% | TP / (TP + FP) |
+| Recall / Sensitivity (TPR) | 97.92% | TP / (TP + FN) |
+| Specificity (TNR) | 95.47% | TN / (TN + FP) |
+| Negative predictive value (NPV) | 98.47% | TN / (TN + FN) |
+| F1 score (Anomaly) | 95.87% | 2 * Precision * Recall / (Precision + Recall) |
+| Macro F1 | 96.41% | Unweighted mean of class F1 scores |
+| Matthews correlation (MCC) | 0.9288 | Balanced correlation (-1 to +1) |
+| Cohen's kappa | 0.9282 | Agreement above chance |
 
 ## How it works
 

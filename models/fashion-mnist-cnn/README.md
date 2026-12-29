@@ -2,6 +2,8 @@
 
 Classify clothing with a six-layer CNN. The 6,603-byte file scored 91.63% accuracy.
 
+![Fashion-MNIST clothing classifier: worked example](./visual.png)
+
 ## Code
 
 `fashion_tiny.py` (6,603 bytes).
@@ -64,6 +66,39 @@ Rows show the true class. Columns show the prediction. Each entry counts test ex
    8    1    0    2    4    0    3    1    3  985    1
    9    0    0    0    0    0    5    0   36    0  959
 ```
+
+### Detailed classification metrics
+
+Computed directly from the held-out confusion matrix above.
+
+| Overall metric | Value |
+| --- | ---: |
+| Test samples (N) | 10,000 (9,163 correct, 837 errors) |
+| Accuracy | 91.63% |
+| Balanced accuracy (macro recall) | 91.63% |
+| Macro precision | 91.58% |
+| Macro F1 | 91.59% |
+| Weighted F1 | 91.59% |
+| Matthews correlation (MCC) | 0.9070 |
+| Cohen's kappa | 0.9070 |
+
+<details>
+<summary>Per-class breakdown (10 classes: TP, FP, FN, Precision, Recall, Specificity, F1)</summary>
+
+| Class | Support | TP | FP | FN | Precision | Recall | Specificity | F1 |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 0 | 1,000 | 887 | 154 | 113 | 85.21% | 88.70% | 98.29% | 86.92% |
+| 1 | 1,000 | 980 | 5 | 20 | 99.49% | 98.00% | 99.94% | 98.74% |
+| 2 | 1,000 | 884 | 124 | 116 | 87.70% | 88.40% | 98.62% | 88.05% |
+| 3 | 1,000 | 926 | 82 | 74 | 91.87% | 92.60% | 99.09% | 92.23% |
+| 4 | 1,000 | 865 | 129 | 135 | 87.02% | 86.50% | 98.57% | 86.76% |
+| 5 | 1,000 | 974 | 18 | 26 | 98.19% | 97.40% | 99.80% | 97.79% |
+| 6 | 1,000 | 726 | 217 | 274 | 76.99% | 72.60% | 97.59% | 74.73% |
+| 7 | 1,000 | 977 | 59 | 23 | 94.31% | 97.70% | 99.34% | 95.97% |
+| 8 | 1,000 | 985 | 24 | 15 | 97.62% | 98.50% | 99.73% | 98.06% |
+| 9 | 1,000 | 959 | 25 | 41 | 97.46% | 95.90% | 99.72% | 96.67% |
+
+</details>
 
 ## How it works
 

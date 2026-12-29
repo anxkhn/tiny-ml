@@ -2,6 +2,8 @@
 
 Flag spam with short groups of text patterns. The 346-byte file scored 98.45% accuracy, 93.94% spam F1.
 
+![SMS spam filter: worked example](./visual.png)
+
 ## Code
 
 `sms_spam_tiny.py` (346 bytes).
@@ -30,6 +32,28 @@ Rows show the true class. Columns show the prediction. Each entry counts test ex
    0  895    9
    1    7  124
 ```
+
+### Detailed classification metrics
+
+Computed directly from the held-out confusion matrix above (positive class: **1**, negative class: **0**).
+
+| Metric | Value | Definition |
+| --- | ---: | --- |
+| Test samples (N) | 1,035 | 1,019 correct, 16 errors (1.55% error rate) |
+| True positives (TP) | 124 | Correctly predicted 1 |
+| True negatives (TN) | 895 | Correctly predicted 0 |
+| False positives (FP) | 9 | 0 predicted as 1 (FPR: 1.00%) |
+| False negatives (FN) | 7 | 1 predicted as 0 (FNR: 5.34%) |
+| Accuracy | 98.45% | (TP + TN) / N |
+| Balanced accuracy | 96.83% | (Sensitivity + Specificity) / 2 |
+| Precision (PPV) | 93.23% | TP / (TP + FP) |
+| Recall / Sensitivity (TPR) | 94.66% | TP / (TP + FN) |
+| Specificity (TNR) | 99.00% | TN / (TN + FP) |
+| Negative predictive value (NPV) | 99.22% | TN / (TN + FN) |
+| F1 score (1) | 93.94% | 2 * Precision * Recall / (Precision + Recall) |
+| Macro F1 | 96.53% | Unweighted mean of class F1 scores |
+| Matthews correlation (MCC) | 0.9306 | Balanced correlation (-1 to +1) |
+| Cohen's kappa | 0.9305 | Agreement above chance |
 
 ## How it works
 

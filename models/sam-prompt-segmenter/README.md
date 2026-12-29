@@ -45,6 +45,28 @@ The matrix pools pixels across clicks. Dice averages clicks within each scene, t
 | RGB flood | 89.80207% |
 | global RGB threshold | 99.96572% |
 
+### Detailed classification metrics
+
+Computed directly from the held-out confusion matrix above (positive class: **Target**, negative class: **Other**).
+
+| Metric | Value | Definition |
+| --- | ---: | --- |
+| Test samples (N) | 5,808,384 | 5,808,186 correct, 198 errors (0.00% error rate) |
+| True positives (TP) | 262,423 | Correctly predicted Target |
+| True negatives (TN) | 5,545,763 | Correctly predicted Other |
+| False positives (FP) | 145 | Other predicted as Target (FPR: 0.00%) |
+| False negatives (FN) | 53 | Target predicted as Other (FNR: 0.02%) |
+| Accuracy | 100.00% | (TP + TN) / N |
+| Balanced accuracy | 99.99% | (Sensitivity + Specificity) / 2 |
+| Precision (PPV) | 99.94% | TP / (TP + FP) |
+| Recall / Sensitivity (TPR) | 99.98% | TP / (TP + FN) |
+| Specificity (TNR) | 100.00% | TN / (TN + FP) |
+| Negative predictive value (NPV) | 100.00% | TN / (TN + FN) |
+| F1 score (Target) | 99.96% | 2 * Precision * Recall / (Precision + Recall) |
+| Macro F1 | 99.98% | Unweighted mean of class F1 scores |
+| Matthews correlation (MCC) | 0.9996 | Balanced correlation (-1 to +1) |
+| Cohen's kappa | 0.9996 | Agreement above chance |
+
 ## How it works
 
 A shared 16-unit network scores each pixel from its color, its channel differences from the clicked pixel and its distance from the click. Distinct synthetic ink colors make this easy. A global RGB threshold scores slightly higher. The model borrows the SAM click interface. It has no pretrained SAM encoder, and the test says little about same-color objects or natural photos.

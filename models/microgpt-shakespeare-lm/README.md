@@ -2,6 +2,8 @@
 
 Predicts the next character from the previous twelve. The 3242-byte model scored 3.148815591 bits per character.
 
+![A character model for Shakespeare: worked example](./visual.png)
+
 ## Code
 
 [microgpt_tiny.py](microgpt_tiny.py), 3242 bytes.

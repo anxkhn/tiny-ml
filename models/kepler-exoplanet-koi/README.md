@@ -2,6 +2,8 @@
 
 Separates confirmed planets from false positives. The 798-byte model scored 97.146649% accuracy.
 
+![Kepler objects of interest: worked example](./visual.png)
+
 ## Code
 
 [exoplanet_tiny.py](exoplanet_tiny.py), 798 bytes.
@@ -36,6 +38,28 @@ Rows show the actual label. Columns show the prediction. The diagonal accounts f
 | Confirmed | 11 | 509 |
 
 Balanced accuracy: 97.321234%. F1 for the positive class (confirmed): 95.947220%.
+
+### Detailed classification metrics
+
+Computed directly from the held-out confusion matrix above (positive class: **Confirmed**, negative class: **False positive**).
+
+| Metric | Value | Definition |
+| --- | ---: | --- |
+| Test samples (N) | 1,507 | 1,464 correct, 43 errors (2.85% error rate) |
+| True positives (TP) | 509 | Correctly predicted Confirmed |
+| True negatives (TN) | 955 | Correctly predicted False positive |
+| False positives (FP) | 32 | False positive predicted as Confirmed (FPR: 3.24%) |
+| False negatives (FN) | 11 | Confirmed predicted as False positive (FNR: 2.12%) |
+| Accuracy | 97.15% | (TP + TN) / N |
+| Balanced accuracy | 97.32% | (Sensitivity + Specificity) / 2 |
+| Precision (PPV) | 94.09% | TP / (TP + FP) |
+| Recall / Sensitivity (TPR) | 97.88% | TP / (TP + FN) |
+| Specificity (TNR) | 96.76% | TN / (TN + FP) |
+| Negative predictive value (NPV) | 98.86% | TN / (TN + FN) |
+| F1 score (Confirmed) | 95.95% | 2 * Precision * Recall / (Precision + Recall) |
+| Macro F1 | 96.87% | Unweighted mean of class F1 scores |
+| Matthews correlation (MCC) | 0.9379 | Balanced correlation (-1 to +1) |
+| Cohen's kappa | 0.9375 | Agreement above chance |
 
 ## How it works
 

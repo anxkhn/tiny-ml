@@ -2,6 +2,8 @@
 
 The model recalls a marked symbol after a stream of distractors. The 297 bytes of Python include all learned parameters. Verified result: 100.0000% accuracy.
 
+![Selective state space memory: worked example](./visual.png)
+
 ## Code
 
 [mamba_ssm_tiny.py](mamba_ssm_tiny.py), 297 bytes including the model parameters and inference code.
@@ -38,6 +40,33 @@ Rows show actual classes. Columns show predictions. Correct: 6,000 of 6,000.
 | 1 | 0 | 1492 | 0 | 0 |
 | 2 | 0 | 0 | 1518 | 0 |
 | 3 | 0 | 0 | 0 | 1525 |
+
+### Detailed classification metrics
+
+Computed directly from the held-out confusion matrix above.
+
+| Overall metric | Value |
+| --- | ---: |
+| Test samples (N) | 6,000 (6,000 correct, 0 errors) |
+| Accuracy | 100.00% |
+| Balanced accuracy (macro recall) | 100.00% |
+| Macro precision | 100.00% |
+| Macro F1 | 100.00% |
+| Weighted F1 | 100.00% |
+| Matthews correlation (MCC) | 1.0000 |
+| Cohen's kappa | 1.0000 |
+
+<details>
+<summary>Per-class breakdown (4 classes: TP, FP, FN, Precision, Recall, Specificity, F1)</summary>
+
+| Class | Support | TP | FP | FN | Precision | Recall | Specificity | F1 |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 0 | 1,465 | 1,465 | 0 | 0 | 100.00% | 100.00% | 100.00% | 100.00% |
+| 1 | 1,492 | 1,492 | 0 | 0 | 100.00% | 100.00% | 100.00% | 100.00% |
+| 2 | 1,518 | 1,518 | 0 | 0 | 100.00% | 100.00% | 100.00% | 100.00% |
+| 3 | 1,525 | 1,525 | 0 | 0 | 100.00% | 100.00% | 100.00% | 100.00% |
+
+</details>
 
 ## How it works
 

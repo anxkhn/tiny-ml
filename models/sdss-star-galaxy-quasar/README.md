@@ -2,6 +2,8 @@
 
 198 bytes, 8000 train, 2000 test, 1961 correct, 98.05%.
 
+![Star, galaxy or quasar?: worked example](./visual.png)
+
 ## Code
 
 `sdss_tiny.py` is 198 bytes without a trailing newline. `predict(x)` returns a zero-based index in this order: GALAXY, QSO, STAR.
@@ -27,6 +29,32 @@ Rows are the recorded labels. Columns are the predictions from `sdss_tiny.py`.
 | GALAXY | 1681 | 5 | 1 |
 | QSO | 33 | 100 | 0 |
 | STAR | 0 | 0 | 180 |
+
+### Detailed classification metrics
+
+Computed directly from the held-out confusion matrix above.
+
+| Overall metric | Value |
+| --- | ---: |
+| Test samples (N) | 2,000 (1,961 correct, 39 errors) |
+| Accuracy | 98.05% |
+| Balanced accuracy (macro recall) | 91.61% |
+| Macro precision | 97.59% |
+| Macro F1 | 94.20% |
+| Weighted F1 | 97.95% |
+| Matthews correlation (MCC) | 0.9280 |
+| Cohen's kappa | 0.9265 |
+
+<details>
+<summary>Per-class breakdown (3 classes: TP, FP, FN, Precision, Recall, Specificity, F1)</summary>
+
+| Class | Support | TP | FP | FN | Precision | Recall | Specificity | F1 |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| GALAXY | 1,687 | 1,681 | 33 | 6 | 98.07% | 99.64% | 89.46% | 98.85% |
+| QSO | 133 | 100 | 5 | 33 | 95.24% | 75.19% | 99.73% | 84.03% |
+| STAR | 180 | 180 | 1 | 0 | 99.45% | 100.00% | 99.95% | 99.72% |
+
+</details>
 
 ## How it works
 

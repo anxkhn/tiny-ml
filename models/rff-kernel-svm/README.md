@@ -2,6 +2,8 @@
 
 Classifies pen strokes with a nonlinear decision boundary. The **881-byte** model achieved **98.863120% accuracy**.
 
+![Random Fourier feature SVM: worked example](./visual.png)
+
 ## Code
 
 [`rff_svm_tiny.py`](rff_svm_tiny.py) contains 881 bytes including line breaks.
@@ -41,6 +43,39 @@ Rows give the true class. Columns give the prediction.
 | 9 | 0 | 0 | 0 | 2 | 0 | 0 | 0 | 1 | 0 | 208 |
 
 Correct: 2,174 of 2,199.
+
+### Detailed classification metrics
+
+Computed directly from the held-out confusion matrix above.
+
+| Overall metric | Value |
+| --- | ---: |
+| Test samples (N) | 2,199 (2,174 correct, 25 errors) |
+| Accuracy | 98.86% |
+| Balanced accuracy (macro recall) | 98.88% |
+| Macro precision | 98.89% |
+| Macro F1 | 98.87% |
+| Weighted F1 | 98.86% |
+| Matthews correlation (MCC) | 0.9874 |
+| Cohen's kappa | 0.9874 |
+
+<details>
+<summary>Per-class breakdown (10 classes: TP, FP, FN, Precision, Recall, Specificity, F1)</summary>
+
+| Class | Support | TP | FP | FN | Precision | Recall | Specificity | F1 |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 0 | 229 | 228 | 0 | 1 | 100.00% | 99.56% | 100.00% | 99.78% |
+| 1 | 229 | 218 | 1 | 11 | 99.54% | 95.20% | 99.95% | 97.32% |
+| 2 | 229 | 227 | 8 | 2 | 96.60% | 99.13% | 99.59% | 97.84% |
+| 3 | 211 | 209 | 5 | 2 | 97.66% | 99.05% | 99.75% | 98.35% |
+| 4 | 229 | 227 | 0 | 2 | 100.00% | 99.13% | 100.00% | 99.56% |
+| 5 | 211 | 210 | 1 | 1 | 99.53% | 99.53% | 99.95% | 99.53% |
+| 6 | 211 | 211 | 1 | 0 | 99.53% | 100.00% | 99.95% | 99.76% |
+| 7 | 228 | 227 | 6 | 1 | 97.42% | 99.56% | 99.70% | 98.48% |
+| 8 | 211 | 209 | 1 | 2 | 99.52% | 99.05% | 99.95% | 99.29% |
+| 9 | 211 | 208 | 2 | 3 | 99.05% | 98.58% | 99.90% | 98.81% |
+
+</details>
 
 ## How it works
 

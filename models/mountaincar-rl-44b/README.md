@@ -2,6 +2,8 @@
 
 Builds momentum by pushing in the direction of travel. The **44-byte** model achieved **98.64792395970498 mean return**.
 
+![Continuous MountainCar policy: worked example](./visual.png)
+
 ## Code
 
 [`mountaincar_tiny.py`](mountaincar_tiny.py) contains 44 bytes including line breaks.

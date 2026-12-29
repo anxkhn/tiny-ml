@@ -2,6 +2,8 @@
 
 147 bytes, 266 train, 67 test, 67 correct, 100.00%.
 
+![Three penguin species: worked example](./visual.png)
+
 ## Code
 
 `penguins_tiny.py` is 147 bytes without a trailing newline. `predict(x)` returns a zero-based index in this order: Adelie, Chinstrap, Gentoo.
@@ -27,6 +29,32 @@ Rows are the recorded labels. Columns are the predictions from `penguins_tiny.py
 | Adelie | 29 | 0 | 0 |
 | Chinstrap | 0 | 14 | 0 |
 | Gentoo | 0 | 0 | 24 |
+
+### Detailed classification metrics
+
+Computed directly from the held-out confusion matrix above.
+
+| Overall metric | Value |
+| --- | ---: |
+| Test samples (N) | 67 (67 correct, 0 errors) |
+| Accuracy | 100.00% |
+| Balanced accuracy (macro recall) | 100.00% |
+| Macro precision | 100.00% |
+| Macro F1 | 100.00% |
+| Weighted F1 | 100.00% |
+| Matthews correlation (MCC) | 1.0000 |
+| Cohen's kappa | 1.0000 |
+
+<details>
+<summary>Per-class breakdown (3 classes: TP, FP, FN, Precision, Recall, Specificity, F1)</summary>
+
+| Class | Support | TP | FP | FN | Precision | Recall | Specificity | F1 |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| Adelie | 29 | 29 | 0 | 0 | 100.00% | 100.00% | 100.00% | 100.00% |
+| Chinstrap | 14 | 14 | 0 | 0 | 100.00% | 100.00% | 100.00% | 100.00% |
+| Gentoo | 24 | 24 | 0 | 0 | 100.00% | 100.00% | 100.00% | 100.00% |
+
+</details>
 
 ## How it works
 

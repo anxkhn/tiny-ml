@@ -2,6 +2,8 @@
 
 The CNN classifies blood cells from small color images. The 2354 bytes of Python include all learned parameters. Verified result: 91.6106% accuracy.
 
+![Blood cell microscopy: worked example](./visual.png)
+
 ## Code
 
 [bloodmnist_tiny.py](bloodmnist_tiny.py), 2354 bytes including the model parameters and inference code.
@@ -49,6 +51,37 @@ Rows show actual classes. Columns show predictions. Correct: 3,134 of 3,421.
 | 5 | 16 | 0 | 1 | 75 | 9 | 183 | 0 | 0 |
 | 6 | 1 | 1 | 0 | 9 | 1 | 0 | 654 | 0 |
 | 7 | 0 | 0 | 3 | 0 | 0 | 0 | 0 | 467 |
+
+### Detailed classification metrics
+
+Computed directly from the held-out confusion matrix above.
+
+| Overall metric | Value |
+| --- | ---: |
+| Test samples (N) | 3,421 (3,134 correct, 287 errors) |
+| Accuracy | 91.61% |
+| Balanced accuracy (macro recall) | 90.07% |
+| Macro precision | 91.47% |
+| Macro F1 | 90.15% |
+| Weighted F1 | 91.56% |
+| Matthews correlation (MCC) | 0.9027 |
+| Cohen's kappa | 0.9019 |
+
+<details>
+<summary>Per-class breakdown (8 classes: TP, FP, FN, Precision, Recall, Specificity, F1)</summary>
+
+| Class | Support | TP | FP | FN | Precision | Recall | Specificity | F1 |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 0 | 244 | 235 | 92 | 9 | 71.87% | 96.31% | 97.10% | 82.31% |
+| 1 | 624 | 605 | 7 | 19 | 98.86% | 96.96% | 99.75% | 97.90% |
+| 2 | 311 | 276 | 4 | 35 | 98.57% | 88.75% | 99.87% | 93.40% |
+| 3 | 579 | 491 | 116 | 88 | 80.89% | 84.80% | 95.92% | 82.80% |
+| 4 | 243 | 223 | 16 | 20 | 93.31% | 91.77% | 99.50% | 92.53% |
+| 5 | 284 | 183 | 11 | 101 | 94.33% | 64.44% | 99.65% | 76.57% |
+| 6 | 666 | 654 | 39 | 12 | 94.37% | 98.20% | 98.58% | 96.25% |
+| 7 | 470 | 467 | 2 | 3 | 99.57% | 99.36% | 99.93% | 99.47% |
+
+</details>
 
 ## How it works
 

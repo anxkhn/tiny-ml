@@ -2,6 +2,8 @@
 
 474 bytes, 10834 train, 2709 test, 2485 correct, 91.73%.
 
+![Seven dry bean varieties: worked example](./visual.png)
+
 ## Code
 
 `beans_tiny.py` is 474 bytes without a trailing newline. `predict(x)` returns a zero-based index in this order: BARBUNYA, BOMBAY, CALI, DERMASON, HOROZ, SEKER, SIRA.
@@ -31,6 +33,36 @@ Rows are the recorded labels. Columns are the predictions from `beans_tiny.py`.
 | HOROZ | 1 | 0 | 13 | 5 | 350 | 0 | 3 |
 | SEKER | 8 | 0 | 1 | 5 | 0 | 383 | 9 |
 | SIRA | 1 | 0 | 1 | 45 | 8 | 12 | 460 |
+
+### Detailed classification metrics
+
+Computed directly from the held-out confusion matrix above.
+
+| Overall metric | Value |
+| --- | ---: |
+| Test samples (N) | 2,709 (2,485 correct, 224 errors) |
+| Accuracy | 91.73% |
+| Balanced accuracy (macro recall) | 92.84% |
+| Macro precision | 92.92% |
+| Macro F1 | 92.86% |
+| Weighted F1 | 91.74% |
+| Matthews correlation (MCC) | 0.9001 |
+| Cohen's kappa | 0.9000 |
+
+<details>
+<summary>Per-class breakdown (7 classes: TP, FP, FN, Precision, Recall, Specificity, F1)</summary>
+
+| Class | Support | TP | FP | FN | Precision | Recall | Specificity | F1 |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| BARBUNYA | 265 | 236 | 18 | 29 | 92.91% | 89.06% | 99.26% | 90.94% |
+| BOMBAY | 104 | 104 | 0 | 0 | 100.00% | 100.00% | 100.00% | 100.00% |
+| CALI | 326 | 307 | 33 | 19 | 90.29% | 94.17% | 98.62% | 92.19% |
+| DERMASON | 709 | 645 | 55 | 64 | 92.14% | 90.97% | 97.25% | 91.55% |
+| HOROZ | 372 | 350 | 13 | 22 | 96.42% | 94.09% | 99.44% | 95.24% |
+| SEKER | 406 | 383 | 31 | 23 | 92.51% | 94.33% | 98.65% | 93.41% |
+| SIRA | 527 | 460 | 74 | 67 | 86.14% | 87.29% | 96.61% | 86.71% |
+
+</details>
 
 ## How it works
 

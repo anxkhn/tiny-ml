@@ -2,6 +2,8 @@
 
 Identify a spoken digit from raw audio. The 582-byte file scored 94.67% accuracy.
 
+![Spoken digit recognition: worked example](./visual.png)
+
 ## Code
 
 `speech_999b.py` (582 bytes). The file ends without a newline.
@@ -40,6 +42,39 @@ The matrix uses the official split. Leaving out one speaker at a time gives 2,07
    8    0    0    0    1    0    0    4    0   25    0
    9    0    1    0    0    0    0    0    1    0   28
 ```
+
+### Detailed classification metrics
+
+Computed directly from the held-out confusion matrix above.
+
+| Overall metric | Value |
+| --- | ---: |
+| Test samples (N) | 300 (284 correct, 16 errors) |
+| Accuracy | 94.67% |
+| Balanced accuracy (macro recall) | 94.67% |
+| Macro precision | 94.96% |
+| Macro F1 | 94.67% |
+| Weighted F1 | 94.67% |
+| Matthews correlation (MCC) | 0.9411 |
+| Cohen's kappa | 0.9407 |
+
+<details>
+<summary>Per-class breakdown (10 classes: TP, FP, FN, Precision, Recall, Specificity, F1)</summary>
+
+| Class | Support | TP | FP | FN | Precision | Recall | Specificity | F1 |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 0 | 30 | 30 | 0 | 0 | 100.00% | 100.00% | 100.00% | 100.00% |
+| 1 | 30 | 28 | 1 | 2 | 96.55% | 93.33% | 99.63% | 94.92% |
+| 2 | 30 | 27 | 0 | 3 | 100.00% | 90.00% | 100.00% | 94.74% |
+| 3 | 30 | 29 | 4 | 1 | 87.88% | 96.67% | 98.52% | 92.06% |
+| 4 | 30 | 30 | 2 | 0 | 93.75% | 100.00% | 99.26% | 96.77% |
+| 5 | 30 | 29 | 1 | 1 | 96.67% | 96.67% | 99.63% | 96.67% |
+| 6 | 30 | 28 | 5 | 2 | 84.85% | 93.33% | 98.15% | 88.89% |
+| 7 | 30 | 30 | 2 | 0 | 93.75% | 100.00% | 99.26% | 96.77% |
+| 8 | 30 | 25 | 1 | 5 | 96.15% | 83.33% | 99.63% | 89.29% |
+| 9 | 30 | 28 | 0 | 2 | 100.00% | 93.33% | 100.00% | 96.55% |
+
+</details>
 
 ## How it works
 

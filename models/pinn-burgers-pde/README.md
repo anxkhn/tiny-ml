@@ -2,6 +2,8 @@
 
 Approximates a viscous shock from the equation alone. The 290-byte model scored 0.000161841% relative L2 error.
 
+![A physics-informed solution to Burgers' equation: worked example](./visual.png)
+
 ## Code
 
 [pinn_pde_tiny.py](pinn_pde_tiny.py), 290 bytes.

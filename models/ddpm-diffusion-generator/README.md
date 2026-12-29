@@ -57,6 +57,39 @@ Rows show the requested label. Columns show the prediction. The diagonal account
 
 The classifier scored 99.4444% on the 360 real test digits. The matrix measures how often it recognized the requested digit in generated images. It does not measure visual realism.
 
+### Detailed classification metrics
+
+Computed directly from the held-out confusion matrix above.
+
+| Overall metric | Value |
+| --- | ---: |
+| Test samples (N) | 500 (500 correct, 0 errors) |
+| Accuracy | 100.00% |
+| Balanced accuracy (macro recall) | 100.00% |
+| Macro precision | 100.00% |
+| Macro F1 | 100.00% |
+| Weighted F1 | 100.00% |
+| Matthews correlation (MCC) | 1.0000 |
+| Cohen's kappa | 1.0000 |
+
+<details>
+<summary>Per-class breakdown (10 classes: TP, FP, FN, Precision, Recall, Specificity, F1)</summary>
+
+| Class | Support | TP | FP | FN | Precision | Recall | Specificity | F1 |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 0 | 50 | 50 | 0 | 0 | 100.00% | 100.00% | 100.00% | 100.00% |
+| 1 | 50 | 50 | 0 | 0 | 100.00% | 100.00% | 100.00% | 100.00% |
+| 2 | 50 | 50 | 0 | 0 | 100.00% | 100.00% | 100.00% | 100.00% |
+| 3 | 50 | 50 | 0 | 0 | 100.00% | 100.00% | 100.00% | 100.00% |
+| 4 | 50 | 50 | 0 | 0 | 100.00% | 100.00% | 100.00% | 100.00% |
+| 5 | 50 | 50 | 0 | 0 | 100.00% | 100.00% | 100.00% | 100.00% |
+| 6 | 50 | 50 | 0 | 0 | 100.00% | 100.00% | 100.00% | 100.00% |
+| 7 | 50 | 50 | 0 | 0 | 100.00% | 100.00% | 100.00% | 100.00% |
+| 8 | 50 | 50 | 0 | 0 | 100.00% | 100.00% | 100.00% | 100.00% |
+| 9 | 50 | 50 | 0 | 0 | 100.00% | 100.00% | 100.00% | 100.00% |
+
+</details>
+
 ## How it works
 
 Training starts with five cluster centers per digit and adjusts them to predict noise. The export keeps three bits per pixel and drops the two outer columns. At each of 100 reverse steps, the sampler weights the centers by how well they explain the current image. A fresh noise draw lets the same label produce different strokes.

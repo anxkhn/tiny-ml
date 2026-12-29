@@ -2,6 +2,8 @@
 
 Adapts a frozen digit classifier to rotated, shifted images. The adapter uses 279 bytes plus a 26,340-byte frozen base. It reached 97.52% adapted accuracy.
 
+![A rank-six adapter for rotated MNIST: worked example](./visual.png)
+
 ## Code
 
 [lora_tiny.py](lora_tiny.py), 279 bytes.
@@ -44,6 +46,39 @@ Rows show the actual label. Columns show the prediction. The diagonal accounts f
 | MNIST | 9745/10000 | 97.45% |
 | 180 degrees + cyclic shift frozen | 1234/10000 | 12.34% |
 | 180 degrees + cyclic shift LoRA | 9752/10000 | 97.52% |
+
+### Detailed classification metrics
+
+Computed directly from the held-out confusion matrix above.
+
+| Overall metric | Value |
+| --- | ---: |
+| Test samples (N) | 10,000 (9,752 correct, 248 errors) |
+| Accuracy | 97.52% |
+| Balanced accuracy (macro recall) | 97.50% |
+| Macro precision | 97.50% |
+| Macro F1 | 97.50% |
+| Weighted F1 | 97.52% |
+| Matthews correlation (MCC) | 0.9724 |
+| Cohen's kappa | 0.9724 |
+
+<details>
+<summary>Per-class breakdown (10 classes: TP, FP, FN, Precision, Recall, Specificity, F1)</summary>
+
+| Class | Support | TP | FP | FN | Precision | Recall | Specificity | F1 |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 0 | 980 | 971 | 21 | 9 | 97.88% | 99.08% | 99.77% | 98.48% |
+| 1 | 1,135 | 1,123 | 8 | 12 | 99.29% | 98.94% | 99.91% | 99.12% |
+| 2 | 1,032 | 999 | 16 | 33 | 98.42% | 96.80% | 99.82% | 97.61% |
+| 3 | 1,010 | 989 | 31 | 21 | 96.96% | 97.92% | 99.66% | 97.44% |
+| 4 | 982 | 953 | 22 | 29 | 97.74% | 97.05% | 99.76% | 97.39% |
+| 5 | 892 | 868 | 29 | 24 | 96.77% | 97.31% | 99.68% | 97.04% |
+| 6 | 958 | 933 | 15 | 25 | 98.42% | 97.39% | 99.83% | 97.90% |
+| 7 | 1,028 | 1,003 | 34 | 25 | 96.72% | 97.57% | 99.62% | 97.14% |
+| 8 | 974 | 940 | 34 | 34 | 96.51% | 96.51% | 99.62% | 96.51% |
+| 9 | 1,009 | 973 | 38 | 36 | 96.24% | 96.43% | 99.58% | 96.34% |
+
+</details>
 
 ## How it works
 

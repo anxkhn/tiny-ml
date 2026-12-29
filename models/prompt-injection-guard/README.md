@@ -2,6 +2,8 @@
 
 Flags phrases associated with injection labels. The 796-byte model scored 96.2245% accuracy.
 
+![Prompt injection classification: worked example](./visual.png)
+
 ## Code
 
 [prompt_guard_tiny.py](prompt_guard_tiny.py), 796 bytes.
@@ -28,6 +30,28 @@ Rows show the actual label. Columns show the prediction. The diagonal accounts f
 | Injection | 40 | 590 |
 
 F1 for the positive class (injection): 93.9490%.
+
+### Detailed classification metrics
+
+Computed directly from the held-out confusion matrix above (positive class: **Injection**, negative class: **Benign**).
+
+| Metric | Value | Definition |
+| --- | ---: | --- |
+| Test samples (N) | 2,013 | 1,937 correct, 76 errors (3.78% error rate) |
+| True positives (TP) | 590 | Correctly predicted Injection |
+| True negatives (TN) | 1,347 | Correctly predicted Benign |
+| False positives (FP) | 36 | Benign predicted as Injection (FPR: 2.60%) |
+| False negatives (FN) | 40 | Injection predicted as Benign (FNR: 6.35%) |
+| Accuracy | 96.22% | (TP + TN) / N |
+| Balanced accuracy | 95.52% | (Sensitivity + Specificity) / 2 |
+| Precision (PPV) | 94.25% | TP / (TP + FP) |
+| Recall / Sensitivity (TPR) | 93.65% | TP / (TP + FN) |
+| Specificity (TNR) | 97.40% | TN / (TN + FP) |
+| Negative predictive value (NPV) | 97.12% | TN / (TN + FN) |
+| F1 score (Injection) | 93.95% | 2 * Precision * Recall / (Precision + Recall) |
+| Macro F1 | 95.60% | Unweighted mean of class F1 scores |
+| Matthews correlation (MCC) | 0.9121 | Balanced correlation (-1 to +1) |
+| Cohen's kappa | 0.9121 | Agreement above chance |
 
 ## How it works
 

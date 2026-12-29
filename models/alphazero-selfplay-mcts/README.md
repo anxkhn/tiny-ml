@@ -2,6 +2,8 @@
 
 Guides Monte Carlo tree search in tic-tac-toe. The model uses 1665 bytes. Playing first against random moves, it won 253 games, drew 3 and lost none.
 
+![Self-play tic-tac-toe: worked example](./visual.png)
+
 ## Code
 
 [alphazero_tiny.py](alphazero_tiny.py), 1665 bytes.

@@ -2,6 +2,8 @@
 
 One quadratic rule classifies banknotes from four wavelet statistics. The 148 bytes of Python include all learned parameters. Verified result: 100.0000% accuracy.
 
+![Banknote authentication by equation: worked example](./visual.png)
+
 ## Code
 
 [banknote_tiny.py](banknote_tiny.py), 148 bytes including the model parameters and inference code.
@@ -28,6 +30,28 @@ Rows show actual classes. Columns show predictions. Correct: 270 of 270.
 | --- | --- | --- |
 | 0 | 148 | 0 |
 | 1 | 0 | 122 |
+
+### Detailed classification metrics
+
+Computed directly from the held-out confusion matrix above (positive class: **1**, negative class: **0**).
+
+| Metric | Value | Definition |
+| --- | ---: | --- |
+| Test samples (N) | 270 | 270 correct, 0 errors (0.00% error rate) |
+| True positives (TP) | 122 | Correctly predicted 1 |
+| True negatives (TN) | 148 | Correctly predicted 0 |
+| False positives (FP) | 0 | 0 predicted as 1 (FPR: 0.00%) |
+| False negatives (FN) | 0 | 1 predicted as 0 (FNR: 0.00%) |
+| Accuracy | 100.00% | (TP + TN) / N |
+| Balanced accuracy | 100.00% | (Sensitivity + Specificity) / 2 |
+| Precision (PPV) | 100.00% | TP / (TP + FP) |
+| Recall / Sensitivity (TPR) | 100.00% | TP / (TP + FN) |
+| Specificity (TNR) | 100.00% | TN / (TN + FP) |
+| Negative predictive value (NPV) | 100.00% | TN / (TN + FN) |
+| F1 score (1) | 100.00% | 2 * Precision * Recall / (Precision + Recall) |
+| Macro F1 | 100.00% | Unweighted mean of class F1 scores |
+| Matthews correlation (MCC) | 1.0000 | Balanced correlation (-1 to +1) |
+| Cohen's kappa | 1.0000 | Agreement above chance |
 
 ## How it works
 

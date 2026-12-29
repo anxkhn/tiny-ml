@@ -2,6 +2,8 @@
 
 Reads handwritten digits from small image patches. The **2171-byte** model achieved **95.54% accuracy**.
 
+![Vision transformer for MNIST: worked example](./visual.png)
+
 ## Code
 
 [`vit_tiny.py`](vit_tiny.py) contains 2171 bytes including line breaks.
@@ -51,6 +53,39 @@ Rows give the true class. Columns give the prediction.
 | 9 | 9 | 8 | 1 | 6 | 23 | 5 | 0 | 22 | 9 | 926 |
 
 Correct: 9,554 of 10,000.
+
+### Detailed classification metrics
+
+Computed directly from the held-out confusion matrix above.
+
+| Overall metric | Value |
+| --- | ---: |
+| Test samples (N) | 10,000 (9,554 correct, 446 errors) |
+| Accuracy | 95.54% |
+| Balanced accuracy (macro recall) | 95.47% |
+| Macro precision | 95.60% |
+| Macro F1 | 95.50% |
+| Weighted F1 | 95.53% |
+| Matthews correlation (MCC) | 0.9505 |
+| Cohen's kappa | 0.9504 |
+
+<details>
+<summary>Per-class breakdown (10 classes: TP, FP, FN, Precision, Recall, Specificity, F1)</summary>
+
+| Class | Support | TP | FP | FN | Precision | Recall | Specificity | F1 |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 0 | 980 | 971 | 94 | 9 | 91.17% | 99.08% | 98.96% | 94.96% |
+| 1 | 1,135 | 1,126 | 37 | 9 | 96.82% | 99.21% | 99.58% | 98.00% |
+| 2 | 1,032 | 999 | 57 | 33 | 94.60% | 96.80% | 99.36% | 95.69% |
+| 3 | 1,010 | 949 | 32 | 61 | 96.74% | 93.96% | 99.64% | 95.33% |
+| 4 | 982 | 946 | 32 | 36 | 96.73% | 96.33% | 99.65% | 96.53% |
+| 5 | 892 | 838 | 31 | 54 | 96.43% | 93.95% | 99.66% | 95.17% |
+| 6 | 958 | 919 | 24 | 39 | 97.45% | 95.93% | 99.73% | 96.69% |
+| 7 | 1,028 | 987 | 66 | 41 | 93.73% | 96.01% | 99.26% | 94.86% |
+| 8 | 974 | 893 | 38 | 81 | 95.92% | 91.68% | 99.58% | 93.75% |
+| 9 | 1,009 | 926 | 35 | 83 | 96.36% | 91.77% | 99.61% | 94.01% |
+
+</details>
 
 ## How it works
 

@@ -2,6 +2,8 @@
 
 Swings a two-link arm up with a binary torque choice. The **100-byte** model achieved **-73.13 mean return**.
 
+![Acrobot swing-up policy: worked example](./visual.png)
+
 ## Code
 
 [`acrobot_tiny.py`](acrobot_tiny.py) contains 100 bytes including line breaks.

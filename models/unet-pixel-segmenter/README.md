@@ -42,6 +42,28 @@ Rows show actual classes. Columns show predictions. TN: 922,878. FP: 3,977. FN: 
 | Background | 922878 | 3977 |
 | Ink | 8840 | 88305 |
 
+### Detailed classification metrics
+
+Computed directly from the held-out confusion matrix above (positive class: **Ink**, negative class: **Background**).
+
+| Metric | Value | Definition |
+| --- | ---: | --- |
+| Test samples (N) | 1,024,000 | 1,011,183 correct, 12,817 errors (1.25% error rate) |
+| True positives (TP) | 88,305 | Correctly predicted Ink |
+| True negatives (TN) | 922,878 | Correctly predicted Background |
+| False positives (FP) | 3,977 | Background predicted as Ink (FPR: 0.43%) |
+| False negatives (FN) | 8,840 | Ink predicted as Background (FNR: 9.10%) |
+| Accuracy | 98.75% | (TP + TN) / N |
+| Balanced accuracy | 95.24% | (Sensitivity + Specificity) / 2 |
+| Precision (PPV) | 95.69% | TP / (TP + FP) |
+| Recall / Sensitivity (TPR) | 90.90% | TP / (TP + FN) |
+| Specificity (TNR) | 99.57% | TN / (TN + FP) |
+| Negative predictive value (NPV) | 99.05% | TN / (TN + FN) |
+| F1 score (Ink) | 93.23% | 2 * Precision * Recall / (Precision + Recall) |
+| Macro F1 | 96.27% | Unweighted mean of class F1 scores |
+| Matthews correlation (MCC) | 0.9258 | Balanced correlation (-1 to +1) |
+| Cohen's kappa | 0.9254 | Agreement above chance |
+
 ## How it works
 
 The encoder pools twice to see a wider patch of the page. Two skip connections bring sharp edges back into the decoder. Each of the 925 parameters takes five bits. The separate `ablation.pt` file supplies the comparison model without skips.

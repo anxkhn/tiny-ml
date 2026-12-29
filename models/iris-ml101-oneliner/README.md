@@ -2,6 +2,8 @@
 
 122 bytes, 120 train, 30 test, 30 correct, 100.00%.
 
+![Iris in one line: worked example](./visual.png)
+
 ## Code
 
 `iris_tiny.py` is 122 bytes without a trailing newline. `predict(x)` returns a zero-based index in this order: setosa, versicolor, virginica.
@@ -27,6 +29,32 @@ Rows are the recorded labels. Columns are the predictions from `iris_tiny.py`.
 | setosa | 10 | 0 | 0 |
 | versicolor | 0 | 10 | 0 |
 | virginica | 0 | 0 | 10 |
+
+### Detailed classification metrics
+
+Computed directly from the held-out confusion matrix above.
+
+| Overall metric | Value |
+| --- | ---: |
+| Test samples (N) | 30 (30 correct, 0 errors) |
+| Accuracy | 100.00% |
+| Balanced accuracy (macro recall) | 100.00% |
+| Macro precision | 100.00% |
+| Macro F1 | 100.00% |
+| Weighted F1 | 100.00% |
+| Matthews correlation (MCC) | 1.0000 |
+| Cohen's kappa | 1.0000 |
+
+<details>
+<summary>Per-class breakdown (3 classes: TP, FP, FN, Precision, Recall, Specificity, F1)</summary>
+
+| Class | Support | TP | FP | FN | Precision | Recall | Specificity | F1 |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| setosa | 10 | 10 | 0 | 0 | 100.00% | 100.00% | 100.00% | 100.00% |
+| versicolor | 10 | 10 | 0 | 0 | 100.00% | 100.00% | 100.00% | 100.00% |
+| virginica | 10 | 10 | 0 | 0 | 100.00% | 100.00% | 100.00% | 100.00% |
+
+</details>
 
 ## How it works
 

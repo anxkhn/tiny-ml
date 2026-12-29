@@ -2,6 +2,8 @@
 
 The tokenizer encodes English paragraphs and decodes them losslessly. The 990 bytes of Python include all learned parameters. Verified result: 1.957587 bytes/token.
 
+![Byte pair tokenizer: worked example](./visual.png)
+
 ## Code
 
 [bpe_tiny.py](bpe_tiny.py), 990 bytes including the model parameters and inference code.

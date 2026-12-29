@@ -2,6 +2,8 @@
 
 Combines two relativistic velocities. The 596-byte model scored R² 0.9999971280.
 
+![Spline network for velocity addition: worked example](./visual.png)
+
 ## Code
 
 [kan_tiny.py](kan_tiny.py), 596 bytes.

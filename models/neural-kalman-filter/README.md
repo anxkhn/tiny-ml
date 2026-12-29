@@ -2,6 +2,8 @@
 
 Tracks a moving point through noisy and missing observations. The **462-byte** model achieved **2.5025773101769877 all-frame RMSE**.
 
+![Neural Kalman filter: worked example](./visual.png)
+
 ## Code
 
 [`kalman_neural_tiny.py`](kalman_neural_tiny.py) contains 462 bytes including line breaks.

@@ -2,6 +2,8 @@
 
 The model solves analogies across related topics. The 1616 bytes of Python include all learned parameters. Verified result: 100% analogy accuracy.
 
+![Word vectors for a controlled vocabulary: worked example](./visual.png)
+
 ## Code
 
 [word2vec_tiny.py](word2vec_tiny.py), 1616 bytes including the model parameters and inference code.

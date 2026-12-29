@@ -2,6 +2,8 @@
 
 Brakes a simulated rocket and steers it to the pad. The **216-byte** model achieved **1000/1000 successful landings**.
 
+![Rocket landing autopilot: worked example](./visual.png)
+
 ## Code
 
 [`rocket_tiny.py`](rocket_tiny.py) contains 216 bytes including line breaks.

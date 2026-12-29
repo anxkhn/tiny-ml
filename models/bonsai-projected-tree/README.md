@@ -2,6 +2,8 @@
 
 Recognizes a digit from its pen trajectory. The **596-byte** model achieved **98.590268% accuracy**.
 
+![Bonsai projected tree: worked example](./visual.png)
+
 ## Code
 
 [`bonsai_tiny.py`](bonsai_tiny.py) contains 596 bytes including line breaks.
@@ -42,6 +44,39 @@ Rows give the true class. Columns give the prediction.
 | 9 | 0 | 0 | 0 | 0 | 1 | 2 | 0 | 1 | 0 | 207 |
 
 Correct: 2,168 of 2,199.
+
+### Detailed classification metrics
+
+Computed directly from the held-out confusion matrix above.
+
+| Overall metric | Value |
+| --- | ---: |
+| Test samples (N) | 2,199 (2,168 correct, 31 errors) |
+| Accuracy | 98.59% |
+| Balanced accuracy (macro recall) | 98.59% |
+| Macro precision | 98.61% |
+| Macro F1 | 98.60% |
+| Weighted F1 | 98.59% |
+| Matthews correlation (MCC) | 0.9843 |
+| Cohen's kappa | 0.9843 |
+
+<details>
+<summary>Per-class breakdown (10 classes: TP, FP, FN, Precision, Recall, Specificity, F1)</summary>
+
+| Class | Support | TP | FP | FN | Precision | Recall | Specificity | F1 |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 0 | 229 | 228 | 2 | 1 | 99.13% | 99.56% | 99.90% | 99.35% |
+| 1 | 229 | 221 | 3 | 8 | 98.66% | 96.51% | 99.85% | 97.57% |
+| 2 | 229 | 228 | 8 | 1 | 96.61% | 99.56% | 99.59% | 98.06% |
+| 3 | 211 | 209 | 4 | 2 | 98.12% | 99.05% | 99.80% | 98.58% |
+| 4 | 229 | 227 | 1 | 2 | 99.56% | 99.13% | 99.95% | 99.34% |
+| 5 | 211 | 208 | 3 | 3 | 98.58% | 98.58% | 99.85% | 98.58% |
+| 6 | 211 | 210 | 1 | 1 | 99.53% | 99.53% | 99.95% | 99.53% |
+| 7 | 228 | 223 | 4 | 5 | 98.24% | 97.81% | 99.80% | 98.02% |
+| 8 | 211 | 207 | 0 | 4 | 100.00% | 98.10% | 100.00% | 99.04% |
+| 9 | 211 | 207 | 5 | 4 | 97.64% | 98.10% | 99.75% | 97.87% |
+
+</details>
 
 ## How it works
 

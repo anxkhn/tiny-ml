@@ -2,6 +2,8 @@
 
 Estimates a single note even when the fundamental is missing. The **604-byte** model achieved **99.10% exact MIDI accuracy**.
 
+![Musical pitch tracker: worked example](./visual.png)
+
 ## Code
 
 [`pitch_tracker_tiny.py`](pitch_tracker_tiny.py) contains 604 bytes including line breaks.

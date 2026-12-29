@@ -2,6 +2,8 @@
 
 Identify land cover in Sentinel-2 satellite tiles. The 4,313-byte file scored 92.7407% accuracy.
 
+![EuroSAT land cover classification: worked example](./visual.png)
+
 ## Code
 
 `eurosat_tiny.py` (4,313 bytes).
@@ -58,6 +60,39 @@ Rows show the true class. Columns show the prediction. Each entry counts test ex
    8    8    3    9   10    1    6    5    0  332    1
    9    4    0    0    0    0    1    0    0    4  441
 ```
+
+### Detailed classification metrics
+
+Computed directly from the held-out confusion matrix above.
+
+| Overall metric | Value |
+| --- | ---: |
+| Test samples (N) | 4,050 (3,756 correct, 294 errors) |
+| Accuracy | 92.74% |
+| Balanced accuracy (macro recall) | 92.58% |
+| Macro precision | 92.64% |
+| Macro F1 | 92.58% |
+| Weighted F1 | 92.72% |
+| Matthews correlation (MCC) | 0.9193 |
+| Cohen's kappa | 0.9192 |
+
+<details>
+<summary>Per-class breakdown (10 classes: TP, FP, FN, Precision, Recall, Specificity, F1)</summary>
+
+| Class | Support | TP | FP | FN | Precision | Recall | Specificity | F1 |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 0 | 450 | 406 | 39 | 44 | 91.24% | 90.22% | 98.92% | 90.73% |
+| 1 | 450 | 444 | 8 | 6 | 98.23% | 98.67% | 99.78% | 98.45% |
+| 2 | 450 | 401 | 67 | 49 | 85.68% | 89.11% | 98.14% | 87.36% |
+| 3 | 375 | 330 | 23 | 45 | 93.48% | 88.00% | 99.37% | 90.66% |
+| 4 | 375 | 362 | 25 | 13 | 93.54% | 96.53% | 99.32% | 95.01% |
+| 5 | 300 | 285 | 24 | 15 | 92.23% | 95.00% | 99.36% | 93.60% |
+| 6 | 375 | 314 | 44 | 61 | 87.71% | 83.73% | 98.80% | 85.68% |
+| 7 | 450 | 441 | 25 | 9 | 94.64% | 98.00% | 99.31% | 96.29% |
+| 8 | 375 | 332 | 32 | 43 | 91.21% | 88.53% | 99.13% | 89.85% |
+| 9 | 450 | 441 | 7 | 9 | 98.44% | 98.00% | 99.81% | 98.22% |
+
+</details>
 
 ## How it works
 
